@@ -1,0 +1,18 @@
+services:
+  jupyterhub:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: jupyterhub
+    ports:
+      - "${JUPYTERHUB_PORT:-8000}:8000"
+    volumes:
+      - ./jupyterhub_config.py:/srv/jupyterhub/jupyterhub_config.py:ro
+      - jupyterhub-data:/srv/jupyterhub/data
+    env_file:
+      - .env
+    restart: unless-stopped
+
+volumes:
+  jupyterhub-data:
+    driver: local

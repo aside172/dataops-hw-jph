@@ -1,0 +1,652 @@
+jupyterhub  | [I 2026-03-12 20:09:00.067 JupyterHub app:3364] Running JupyterHub version 5.4.3
+jupyterhub  | [I 2026-03-12 20:09:00.067 JupyterHub app:3394] Using Authenticator: jupyterhub.auth.DummyAuthenticator-5.4.3
+jupyterhub  | [I 2026-03-12 20:09:00.067 JupyterHub app:3394] Using Spawner: jupyterhub.spawner.SimpleLocalProcessSpawner-5.4.3
+jupyterhub  | [I 2026-03-12 20:09:00.067 JupyterHub app:3394] Using Proxy: jupyterhub.proxy.ConfigurableHTTPProxy-5.4.3
+jupyterhub  | /usr/local/lib/python3.14/site-packages/jupyter_events/schema.py:68: JupyterEventsVersionWarning: The `version` property of an event schema must be a string. It has been type coerced, but in a future version of this library, it will fail to validate. Please update schema: https://schema.jupyter.org/jupyterhub/events/server-action
+jupyterhub  |   validate_schema(_schema)
+jupyterhub  | [D 2026-03-12 20:09:00.068 JupyterHub app:3324] Could not load pycurl: No module named 'pycurl'
+jupyterhub  |     pycurl is recommended if you have a large number of users.
+jupyterhub  | [D 2026-03-12 20:09:00.068 JupyterHub app:2010] Connecting to db: sqlite:////srv/jupyterhub/data/jupyterhub.sqlite
+jupyterhub  | [D 2026-03-12 20:09:00.078 JupyterHub orm:1509] database schema version found: 4621fec11365
+jupyterhub  | [W 2026-03-12 20:09:00.095 JupyterHub auth:1537] DummyAuthenticator.password is deprecated in JupyterHub 5.3. Use SharedPasswordAuthenticator.user_password instead.
+jupyterhub  | [D 2026-03-12 20:09:00.095 JupyterHub app:2350] Loading roles into database
+jupyterhub  | [W 2026-03-12 20:09:00.097 JupyterHub auth:1541] Using testing authenticator DummyAuthenticator! This is not meant for production!
+jupyterhub  | [D 2026-03-12 20:09:00.103 JupyterHub app:2697] Purging expired APITokens
+jupyterhub  | [D 2026-03-12 20:09:00.103 JupyterHub app:2697] Purging expired OAuthCodes
+jupyterhub  | [D 2026-03-12 20:09:00.104 JupyterHub app:2697] Purging expired Shares
+jupyterhub  | [D 2026-03-12 20:09:00.104 JupyterHub app:2697] Purging expired ShareCodes
+jupyterhub  | [D 2026-03-12 20:09:00.105 JupyterHub app:2471] Loading role assignments from config
+jupyterhub  | [D 2026-03-12 20:09:00.109 JupyterHub app:2982] Initializing spawners
+jupyterhub  | [D 2026-03-12 20:09:00.111 JupyterHub app:3138] Loaded users:
+jupyterhub  |     
+jupyterhub  | [I 2026-03-12 20:09:00.111 JupyterHub app:3434] Initialized 0 spawners in 0.002 seconds
+jupyterhub  | [I 2026-03-12 20:09:00.112 JupyterHub metrics:425] Found 1 active users in the last ActiveUserPeriods.twenty_four_hours
+jupyterhub  | [I 2026-03-12 20:09:00.113 JupyterHub metrics:425] Found 1 active users in the last ActiveUserPeriods.seven_days
+jupyterhub  | [I 2026-03-12 20:09:00.113 JupyterHub metrics:425] Found 1 active users in the last ActiveUserPeriods.thirty_days
+jupyterhub  | [W 2026-03-12 20:09:00.113 JupyterHub proxy:748] Running JupyterHub without SSL.  I hope there is SSL termination happening somewhere else...
+jupyterhub  | [I 2026-03-12 20:09:00.113 JupyterHub proxy:752] Starting proxy @ http://0.0.0.0:8000/
+jupyterhub  | [D 2026-03-12 20:09:00.113 JupyterHub proxy:753] Proxy cmd: ['configurable-http-proxy', '--ip', '0.0.0.0', '--port', '8000', '--api-ip', '127.0.0.1', '--api-port', '8001', '--error-target', 'http://127.0.0.1:8081/hub/error', '--log-level', 'info']
+jupyterhub  | [D 2026-03-12 20:09:00.114 JupyterHub proxy:670] Writing proxy pid file: jupyterhub-proxy.pid
+jupyterhub  | [D 2026-03-12 20:09:00.116 JupyterHub utils:278] Waiting 10s for server at 111ed8126354:8000
+jupyterhub  | [D 2026-03-12 20:09:00.116 JupyterHub utils:121] Server at 111ed8126354:8000 not ready: [Errno 111] Connection refused
+jupyterhub  | [D 2026-03-12 20:09:00.116 JupyterHub utils:278] Waiting 10s for server at 127.0.0.1:8001
+jupyterhub  | [D 2026-03-12 20:09:00.117 JupyterHub utils:121] Server at 127.0.0.1:8001 not ready: [Errno 111] Connection refused
+jupyterhub  | [D 2026-03-12 20:09:00.139 JupyterHub utils:121] Server at 127.0.0.1:8001 not ready: [Errno 111] Connection refused
+jupyterhub  | [D 2026-03-12 20:09:00.246 JupyterHub utils:121] Server at 111ed8126354:8000 not ready: [Errno 111] Connection refused
+jupyterhub  | [D 2026-03-12 20:09:00.272 JupyterHub utils:121] Server at 111ed8126354:8000 not ready: [Errno 111] Connection refused
+jupyterhub  | [D 2026-03-12 20:09:00.275 JupyterHub utils:121] Server at 111ed8126354:8000 not ready: [Errno 111] Connection refused
+jupyterhub  | 2026-03-12T20:09:00.277Z [ConfigProxy] [32minfo[39m: Proxying http://8000:0.0.0.0 to (no default)
+jupyterhub  | 2026-03-12T20:09:00.279Z [ConfigProxy] [32minfo[39m: Proxy API at http://8001:127.0.0.1/api/routes
+jupyterhub  | [D 2026-03-12 20:09:00.426 JupyterHub utils:286] Server at 127.0.0.1:8001 responded in 0.31s
+jupyterhub  | [D 2026-03-12 20:09:01.154 JupyterHub utils:286] Server at 111ed8126354:8000 responded in 1.04s
+jupyterhub  | [D 2026-03-12 20:09:01.154 JupyterHub proxy:832] Proxy started and appears to be up
+jupyterhub  | [D 2026-03-12 20:09:01.158 JupyterHub proxy:925] Proxy: Fetching GET http://127.0.0.1:8001/api/routes
+jupyterhub  | 2026-03-12T20:09:01.168Z [ConfigProxy] [32minfo[39m: 200 GET /api/routes 
+jupyterhub  | [I 2026-03-12 20:09:01.169 JupyterHub app:3757] Hub API listening on http://0.0.0.0:8081/hub/
+jupyterhub  | [I 2026-03-12 20:09:01.169 JupyterHub app:3759] Private Hub API connect url http://127.0.0.1:8081/hub/
+jupyterhub  | [D 2026-03-12 20:09:01.169 JupyterHub proxy:389] Fetching routes to check
+jupyterhub  | [D 2026-03-12 20:09:01.169 JupyterHub proxy:925] Proxy: Fetching GET http://127.0.0.1:8001/api/routes
+jupyterhub  | 2026-03-12T20:09:01.172Z [ConfigProxy] [32minfo[39m: 200 GET /api/routes 
+jupyterhub  | [D 2026-03-12 20:09:01.172 JupyterHub proxy:392] Checking routes
+jupyterhub  | [I 2026-03-12 20:09:01.172 JupyterHub proxy:477] Adding route for Hub: / => http://127.0.0.1:8081
+jupyterhub  | [D 2026-03-12 20:09:01.173 JupyterHub proxy:925] Proxy: Fetching POST http://127.0.0.1:8001/api/routes/
+jupyterhub  | 2026-03-12T20:09:01.175Z [ConfigProxy] [32minfo[39m: Adding route / -> http://127.0.0.1:8081
+jupyterhub  | 2026-03-12T20:09:01.175Z [ConfigProxy] [32minfo[39m: Route added / -> http://127.0.0.1:8081
+jupyterhub  | 2026-03-12T20:09:01.176Z [ConfigProxy] [32minfo[39m: 201 POST /api/routes/ 
+jupyterhub  | [I 2026-03-12 20:09:01.176 JupyterHub app:3788] JupyterHub is now running at http://0.0.0.0:8000/
+jupyterhub  | [D 2026-03-12 20:09:01.176 JupyterHub app:3357] It took 1.115 seconds for the Hub to start
+jupyterhub  | [I 2026-03-12 20:10:16.572 JupyterHub log:192] 302 GET / -> /hub/ (@151.101.64.223) 1.58ms
+jupyterhub  | [I 2026-03-12 20:10:16.578 JupyterHub log:192] 302 GET /hub/ -> /hub/login?next=%2Fhub%2F (@151.101.64.223) 0.45ms
+jupyterhub  | [I 2026-03-12 20:10:16.583 JupyterHub _xsrf_utils:130] Setting new xsrf cookie for b'None:-St1Chz7M9DbgQnfB8_ozwmyNEu6SIM4JSYm-pnA7OA=' {'path': '/hub/', 'max_age': 3600}
+jupyterhub  | [I 2026-03-12 20:10:16.583 JupyterHub _xsrf_utils:130] Setting new xsrf cookie for b'None:-St1Chz7M9DbgQnfB8_ozwmyNEu6SIM4JSYm-pnA7OA=' {'path': '/hub/', 'max_age': 3600}
+jupyterhub  | [I 2026-03-12 20:10:16.602 JupyterHub log:192] 200 GET /hub/login?next=%2Fhub%2F (@151.101.64.223) 18.98ms
+jupyterhub  | [D 2026-03-12 20:10:16.616 JupyterHub log:192] 200 GET /hub/static/css/style.min.css?v=1169d53348a10b2020fa67f02516a65c955f1483603703fdb5d65653c099dc66f2a52246ae0856c6f1ebcc5e1c5f527a3fa9210d12e6d8ec77e0e095d9b2c734 (@151.101.64.223) 2.53ms
+jupyterhub  | [D 2026-03-12 20:10:16.617 JupyterHub log:192] 200 GET /hub/static/components/bootstrap/dist/js/bootstrap.bundle.min.js?v=1ef3a326b7703690db9062481b664da83955a8ca3beea6ece0c7b871a8741e80eb7e1adb03ef12065667d4aaef010c3b7082cb3c526f770220a61cd098c9be3f (@151.101.64.223) 0.69ms
+jupyterhub  | [D 2026-03-12 20:10:16.619 JupyterHub log:192] 200 GET /hub/static/components/requirejs/require.js?v=1ff44af658602d913b22fca97c78f98945f47e76dacf9800f32f35350f05e9acda6dc710b8501579076f3980de02f02c97f5994ce1a9864c21865a42262d79ec (@151.101.64.223) 2.21ms
+jupyterhub  | [D 2026-03-12 20:10:16.619 JupyterHub log:192] 200 GET /hub/static/components/jquery/dist/jquery.min.js?v=bf6089ed4698cb8270a8b0c8ad9508ff886a7a842278e98064d5c1790ca3a36d5d69d9f047ef196882554fc104da2c88eb5395f1ee8cf0f3f6ff8869408350fe (@151.101.64.223) 2.43ms
+jupyterhub  | [D 2026-03-12 20:10:16.621 JupyterHub log:192] 200 GET /hub/static/js/darkmode.js?v=2fd9a7d11ad78df9351fed40ab35eab52e1e6a3d516f188b652120e6faf57b8e387a30aae8f52a6fb51563d06d04545c7005da0b77a98c21b0bd28f6d1cdfa11 (@151.101.64.223) 1.33ms
+jupyterhub  | [D 2026-03-12 20:10:16.628 JupyterHub log:192] 200 GET /hub/logo (@151.101.64.223) 0.51ms
+jupyterhub  | [D 2026-03-12 20:10:16.629 JupyterHub log:192] 200 GET /hub/static/components/@fortawesome/fontawesome-free/css/fontawesome.css (@151.101.64.223) 0.61ms
+jupyterhub  | [D 2026-03-12 20:10:16.630 JupyterHub log:192] 200 GET /hub/static/components/@fortawesome/fontawesome-free/css/solid.css (@151.101.64.223) 0.40ms
+jupyterhub  | [D 2026-03-12 20:10:16.652 JupyterHub log:192] 200 GET /hub/static/components/@fortawesome/fontawesome-free/webfonts/fa-solid-900.woff2 (@151.101.64.223) 0.75ms
+jupyterhub  | [D 2026-03-12 20:10:16.679 JupyterHub log:192] 200 GET /hub/static/favicon.ico?v=fde5757cd3892b979919d3b1faa88a410f28829feb5ba22b6cf069f2c6c98675fceef90f932e49b510e74d65c681d5846b943e7f7cc1b41867422f0481085c1f (@151.101.64.223) 0.46ms
+jupyterhub  | [D 2026-03-12 20:10:30.128 JupyterHub roles:326] Assigning default role to User admin
+jupyterhub  | [D 2026-03-12 20:10:30.131 JupyterHub base:681] Setting cookie jupyterhub-session-id: {'httponly': True, 'path': '/'}
+jupyterhub  | [D 2026-03-12 20:10:30.131 JupyterHub base:685] Setting cookie for admin: jupyterhub-hub-login
+jupyterhub  | [D 2026-03-12 20:10:30.131 JupyterHub base:681] Setting cookie jupyterhub-hub-login: {'httponly': True, 'path': '/hub/'}
+jupyterhub  | [I 2026-03-12 20:10:30.132 JupyterHub _xsrf_utils:130] Setting new xsrf cookie for b'-St1Chz7M9DbgQnfB8_ozwmyNEu6SIM4JSYm-pnA7OA=:21a1e7c91a634c32b817b3c85f0952d6' {'path': '/hub/'}
+jupyterhub  | [I 2026-03-12 20:10:30.132 JupyterHub base:973] User logged in: admin
+jupyterhub  | [I 2026-03-12 20:10:30.132 JupyterHub log:192] 302 POST /hub/login?next=%2Fhub%2F -> /hub/ (admin@151.101.64.223) 16.02ms
+jupyterhub  | [D 2026-03-12 20:10:30.143 JupyterHub user:496] Creating <class 'jupyterhub.spawner.SimpleLocalProcessSpawner'> for admin:
+jupyterhub  | [I 2026-03-12 20:10:30.144 JupyterHub log:192] 302 GET /hub/ -> /hub/spawn (admin@151.101.64.223) 7.91ms
+jupyterhub  | [D 2026-03-12 20:10:30.149 JupyterHub scopes:1013] Checking access to /hub/spawn via scope servers!server=admin/
+jupyterhub  | [D 2026-03-12 20:10:30.149 JupyterHub pages:253] Triggering spawn with default options for admin
+jupyterhub  | [D 2026-03-12 20:10:30.149 JupyterHub base:1097] Initiating spawn for admin
+jupyterhub  | [D 2026-03-12 20:10:30.149 JupyterHub base:1101] 0/100 concurrent spawns
+jupyterhub  | [D 2026-03-12 20:10:30.149 JupyterHub base:1106] 0 active servers
+jupyterhub  | [I 2026-03-12 20:10:30.162 JupyterHub provider:661] Creating oauth client jupyterhub-user-admin
+jupyterhub  | uid=1000(admin) gid=1000(admin) groups=1000(admin)
+jupyterhub  | [D 2026-03-12 20:10:30.169 JupyterHub user:913] Calling Spawner.start for admin
+jupyterhub  | [I 2026-03-12 20:10:30.170 JupyterHub spawner:2068] Spawning jupyterhub-singleuser --allow-root
+jupyterhub  | [D 2026-03-12 20:10:30.179 JupyterHub spawner:1706] Polling subprocess every 30s
+jupyterhub  | [D 2026-03-12 20:10:30.181 JupyterHub utils:298] Waiting 120s for server at http://127.0.0.1:41091/user/admin/api
+jupyterhub  | [I 2026-03-12 20:10:31.106 ServerApp] jupyter_lsp | extension was successfully linked.
+jupyterhub  | [I 2026-03-12 20:10:31.107 ServerApp] jupyter_server_terminals | extension was successfully linked.
+jupyterhub  | [I 2026-03-12 20:10:31.107 JupyterHubSingleUser] Starting jupyterhub single-user server extension version 5.4.3
+jupyterhub  | [I 2026-03-12 20:10:31.107 JupyterHubSingleUser] Using default url from environment $JUPYTERHUB_DEFAULT_URL: /lab
+jupyterhub  | [I 2026-03-12 20:10:31.108 ServerApp] jupyterhub | extension was successfully linked.
+jupyterhub  | [W 2026-03-12 20:10:31.109 LabApp] 'extra_template_paths' was found in both NotebookApp and ServerApp. This is likely a recent change. This config will only be set in NotebookApp. Please check if you should also config these traits in ServerApp for your purpose.
+jupyterhub  | [I 2026-03-12 20:10:31.109 ServerApp] jupyterlab | extension was successfully linked.
+jupyterhub  | [W 2026-03-12 20:10:31.110 JupyterNotebookApp] 'extra_template_paths' was found in both NotebookApp and ServerApp. This is likely a recent change. This config will only be set in NotebookApp. Please check if you should also config these traits in ServerApp for your purpose.
+jupyterhub  | [I 2026-03-12 20:10:31.110 ServerApp] notebook | extension was successfully linked.
+jupyterhub  | [I 2026-03-12 20:10:31.111 ServerApp] Writing Jupyter server cookie secret to /tmp/admin/.local/share/jupyter/runtime/jupyter_cookie_secret
+jupyterhub  | [I 2026-03-12 20:10:31.152 JupyterHub log:192] 302 GET /hub/spawn -> /hub/spawn-pending/admin (admin@151.101.64.223) 1005.19ms
+jupyterhub  | [D 2026-03-12 20:10:31.158 JupyterHub scopes:1013] Checking access to /hub/spawn-pending/admin via scope servers!server=admin/
+jupyterhub  | [I 2026-03-12 20:10:31.158 JupyterHub pages:454] admin is pending spawn
+jupyterhub  | [D 2026-03-12 20:10:31.158 JupyterHub _xsrf_utils:161] xsrf id mismatch b'-St1Chz7M9DbgQnfB8_ozwmyNEu6SIM4JSYm-pnA7OA=:21a1e7c91a634c32b817b3c85f0952d6' != b'9e225491c1c34fa2b5170c0959d7c261:21a1e7c91a634c32b817b3c85f0952d6'
+jupyterhub  | [I 2026-03-12 20:10:31.158 JupyterHub _xsrf_utils:130] Setting new xsrf cookie for b'9e225491c1c34fa2b5170c0959d7c261:21a1e7c91a634c32b817b3c85f0952d6' {'path': '/hub/'}
+jupyterhub  | [I 2026-03-12 20:10:31.160 JupyterHub log:192] 200 GET /hub/spawn-pending/admin (admin@151.101.64.223) 4.70ms
+jupyterhub  | [D 2026-03-12 20:10:31.179 JupyterHub log:192] 304 GET /hub/logo (@151.101.64.223) 0.35ms
+jupyterhub  | [D 2026-03-12 20:10:31.183 JupyterHub log:192] 304 GET /hub/static/components/@fortawesome/fontawesome-free/css/fontawesome.css (@151.101.64.223) 0.32ms
+jupyterhub  | [D 2026-03-12 20:10:31.183 JupyterHub log:192] 304 GET /hub/static/components/@fortawesome/fontawesome-free/css/solid.css (@151.101.64.223) 0.49ms
+jupyterhub  | [D 2026-03-12 20:10:31.193 JupyterHub log:192] 304 GET /hub/static/components/@fortawesome/fontawesome-free/webfonts/fa-solid-900.woff2 (@151.101.64.223) 0.45ms
+jupyterhub  | [W 2026-03-12 20:10:31.195 JupyterHub _xsrf_utils:203] Skipping XSRF check for insecure request GET /hub/api/users/admin/server/progress
+jupyterhub  | [D 2026-03-12 20:10:31.195 JupyterHub scopes:1013] Checking access to /hub/api/users/admin/server/progress via scope read:servers!server=admin/
+jupyterhub  | [I 2026-03-12 20:10:31.282 ServerApp] notebook_shim | extension was successfully linked.
+jupyterhub  | [I 2026-03-12 20:10:31.289 ServerApp] notebook_shim | extension was successfully loaded.
+jupyterhub  | [I 2026-03-12 20:10:31.290 ServerApp] jupyter_lsp | extension was successfully loaded.
+jupyterhub  | [I 2026-03-12 20:10:31.290 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+jupyterhub  | [I 2026-03-12 20:10:31.292 JupyterHub log:192] 200 GET /hub/api (@127.0.0.1) 0.28ms
+jupyterhub  | [I 2026-03-12 20:10:31.293 JupyterHubSingleUser] Updating Hub with activity every 300 seconds
+jupyterhub  | [I 2026-03-12 20:10:31.293 ServerApp] jupyterhub | extension was successfully loaded.
+jupyterhub  | [I 2026-03-12 20:10:31.296 LabApp] JupyterLab extension loaded from /usr/local/lib/python3.14/site-packages/jupyterlab
+jupyterhub  | [I 2026-03-12 20:10:31.296 LabApp] JupyterLab application directory is /usr/local/share/jupyter/lab
+jupyterhub  | [I 2026-03-12 20:10:31.296 LabApp] Extension Manager is 'pypi'.
+jupyterhub  | [I 2026-03-12 20:10:31.312 ServerApp] jupyterlab | extension was successfully loaded.
+jupyterhub  | [I 2026-03-12 20:10:31.313 ServerApp] notebook | extension was successfully loaded.
+jupyterhub  | [I 2026-03-12 20:10:31.313 ServerApp] Serving notebooks from local directory: /tmp/admin
+jupyterhub  | [I 2026-03-12 20:10:31.313 ServerApp] Jupyter Server 2.17.0 is running at:
+jupyterhub  | [I 2026-03-12 20:10:31.313 ServerApp] http://127.0.0.1:41091/user/admin/lab?token=...
+jupyterhub  | [I 2026-03-12 20:10:31.313 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+jupyterhub  | [D 2026-03-12 20:10:31.316 JupyterHub base:366] Recording first activity for <APIToken('dd8c...', user='admin', client_id='jupyterhub')>
+jupyterhub  | [D 2026-03-12 20:10:31.319 JupyterHub scopes:1013] Checking access to /hub/api/users/admin/activity via scope users:activity!user=admin
+jupyterhub  | [D 2026-03-12 20:10:31.320 JupyterHub users:1005] Activity for user admin: 2026-03-12T20:10:31.284340Z
+jupyterhub  | [D 2026-03-12 20:10:31.320 JupyterHub users:1023] Activity on server admin/: 2026-03-12T20:10:31.284340Z
+jupyterhub  | [I 2026-03-12 20:10:31.322 JupyterHub log:192] 200 POST /hub/api/users/admin/activity (admin@127.0.0.1) 6.38ms
+jupyterhub  | [I 2026-03-12 20:10:31.450 ServerApp] 200 GET /user/admin/api (@127.0.0.1) 0.47ms
+jupyterhub  | [D 2026-03-12 20:10:31.450 JupyterHub utils:334] Server at http://127.0.0.1:41091/user/admin/api responded in 1.27s
+jupyterhub  | [D 2026-03-12 20:10:31.450 JupyterHub _version:73] jupyterhub and jupyterhub-singleuser both on version 5.4.3
+jupyterhub  | [I 2026-03-12 20:10:31.450 JupyterHub base:1126] User admin took 1.301 seconds to start
+jupyterhub  | [I 2026-03-12 20:10:31.451 JupyterHub proxy:331] Adding user admin to proxy /user/admin/ => http://127.0.0.1:41091
+jupyterhub  | [D 2026-03-12 20:10:31.451 JupyterHub proxy:925] Proxy: Fetching POST http://127.0.0.1:8001/api/routes/user/admin
+jupyterhub  | 2026-03-12T20:10:31.451Z [ConfigProxy] [32minfo[39m: Adding route /user/admin -> http://127.0.0.1:41091
+jupyterhub  | 2026-03-12T20:10:31.451Z [ConfigProxy] [32minfo[39m: Route added /user/admin -> http://127.0.0.1:41091
+jupyterhub  | 2026-03-12T20:10:31.452Z [ConfigProxy] [32minfo[39m: 201 POST /api/routes/user/admin 
+jupyterhub  | [I 2026-03-12 20:10:31.452 JupyterHub users:899] Server admin is ready
+jupyterhub  | [I 2026-03-12 20:10:31.452 JupyterHub log:192] 200 GET /hub/api/users/admin/server/progress?_xsrf=[secret] (admin@151.101.64.223) 258.18ms
+jupyterhub  | [D 2026-03-12 20:10:31.462 JupyterHub scopes:1013] Checking access to /hub/spawn-pending/admin via scope servers!server=admin/
+jupyterhub  | [I 2026-03-12 20:10:31.462 JupyterHub log:192] 302 GET /hub/spawn-pending/admin -> /user/admin/ (admin@151.101.64.223) 1.83ms
+jupyterhub  | [I 2026-03-12 20:10:31.466 ServerApp] 302 GET /user/admin/ -> /user/admin/lab? (@151.101.64.223) 0.46ms
+jupyterhub  | [I 2026-03-12 20:10:31.468 ServerApp] 302 GET /user/admin/lab -> /hub/api/oauth2/authorize?client_id=jupyterhub-user-admin&redirect_uri=%2Fuser%2Fadmin%2Foauth_callback&response_type=code&state=[secret] (@151.101.64.223) 0.72ms
+jupyterhub  | [D 2026-03-12 20:10:31.472 JupyterHub provider:421] Validating client id jupyterhub-user-admin
+jupyterhub  | [D 2026-03-12 20:10:31.473 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:362] Validating redirection uri /user/admin/oauth_callback for client jupyterhub-user-admin.
+jupyterhub  | [D 2026-03-12 20:10:31.473 oauthlib.oauth2.rfc6749.grant_types.base base:228] Using provided redirect_uri /user/admin/oauth_callback
+jupyterhub  | [D 2026-03-12 20:10:31.473 JupyterHub provider:497] validate_redirect_uri: client_id=jupyterhub-user-admin, redirect_uri=/user/admin/oauth_callback
+jupyterhub  | [D 2026-03-12 20:10:31.473 oauthlib.oauth2.rfc6749.grant_types.base base:172] Validating access to scopes ['read:users:name!user', 'access:servers!server=admin/', 'read:users:groups!user'] for client 'jupyterhub-user-admin' (<OAuthClient(identifier='jupyterhub-user-admin')>).
+jupyterhub  | [D 2026-03-12 20:10:31.473 JupyterHub provider:624] Allowing request for scope(s) for jupyterhub-user-admin:  read:users:name!user,access:servers!server=admin/,read:users:groups!user
+jupyterhub  | [D 2026-03-12 20:10:31.474 JupyterHub auth:326] Skipping oauth confirmation for <User(admin 1/1 running)> accessing Server at /user/admin/
+jupyterhub  | [D 2026-03-12 20:10:31.474 oauthlib.oauth2.rfc6749.endpoints.authorization authorization:98] Dispatching response_type code request to <oauthlib.oauth2.rfc6749.grant_types.authorization_code.AuthorizationCodeGrant object at 0xffffa96c1be0>.
+jupyterhub  | [D 2026-03-12 20:10:31.474 JupyterHub provider:421] Validating client id jupyterhub-user-admin
+jupyterhub  | [D 2026-03-12 20:10:31.474 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:362] Validating redirection uri /user/admin/oauth_callback for client jupyterhub-user-admin.
+jupyterhub  | [D 2026-03-12 20:10:31.474 oauthlib.oauth2.rfc6749.grant_types.base base:228] Using provided redirect_uri /user/admin/oauth_callback
+jupyterhub  | [D 2026-03-12 20:10:31.474 JupyterHub provider:497] validate_redirect_uri: client_id=jupyterhub-user-admin, redirect_uri=/user/admin/oauth_callback
+jupyterhub  | [D 2026-03-12 20:10:31.474 oauthlib.oauth2.rfc6749.grant_types.base base:172] Validating access to scopes {'read:users:name!user', 'access:servers!server=admin/', 'read:users:groups!user'} for client 'jupyterhub-user-admin' (<OAuthClient(identifier='jupyterhub-user-admin')>).
+jupyterhub  | [D 2026-03-12 20:10:31.474 JupyterHub provider:624] Allowing request for scope(s) for jupyterhub-user-admin:  read:users:name!user,access:servers!server=admin/,read:users:groups!user
+jupyterhub  | [D 2026-03-12 20:10:31.474 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:245] Pre resource owner authorization validation ok for <oauthlib.Request SANITIZED>.
+jupyterhub  | [D 2026-03-12 20:10:31.475 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:170] Created authorization code grant {'code': 'RGCJZtoCg7adXTWoi3wI4BF3NBNbWm', 'state': 'DOMEmCYvXEwVzh2AhRJMeA'} for request <oauthlib.Request SANITIZED>.
+jupyterhub  | [D 2026-03-12 20:10:31.475 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:277] Saving grant {'code': 'RGCJZtoCg7adXTWoi3wI4BF3NBNbWm', 'state': 'DOMEmCYvXEwVzh2AhRJMeA'} for <oauthlib.Request SANITIZED>.
+jupyterhub  | [D 2026-03-12 20:10:31.475 JupyterHub provider:247] Saving authorization code jupyterhub-user-admin, RGC..., (), {}
+jupyterhub  | [I 2026-03-12 20:10:31.477 JupyterHub log:192] 302 GET /hub/api/oauth2/authorize?client_id=jupyterhub-user-admin&redirect_uri=%2Fuser%2Fadmin%2Foauth_callback&response_type=code&state=[secret] -> /user/admin/oauth_callback?code=[secret]&state=[secret] (admin@151.101.64.223) 6.49ms
+jupyterhub  | [D 2026-03-12 20:10:31.481 oauthlib.oauth2.rfc6749.endpoints.token token:112] Dispatching grant_type authorization_code request to <oauthlib.oauth2.rfc6749.grant_types.authorization_code.AuthorizationCodeGrant object at 0xffffa96c1be0>.
+jupyterhub  | [D 2026-03-12 20:10:31.481 JupyterHub provider:58] authenticate_client <oauthlib.Request SANITIZED>
+jupyterhub  | [D 2026-03-12 20:10:31.485 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:532] Using provided redirect_uri /user/admin/oauth_callback
+jupyterhub  | [D 2026-03-12 20:10:31.485 JupyterHub provider:117] confirm_redirect_uri: client_id=jupyterhub-user-admin, redirect_uri=/user/admin/oauth_callback
+jupyterhub  | [D 2026-03-12 20:10:31.485 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:301] Token request validation ok for <oauthlib.Request SANITIZED>.
+jupyterhub  | [D 2026-03-12 20:10:31.485 JupyterHub provider:345] Saving bearer token {'access_token': 'REDACTED', 'expires_in': 1209600, 'token_type': 'Bearer', 'scope': 'read:users:name!user access:servers!server=admin/ read:users:groups!user', 'refresh_token': 'REDACTED'}
+jupyterhub  | [D 2026-03-12 20:10:31.487 JupyterHub provider:205] Deleting oauth code RGC... for jupyterhub-user-admin
+jupyterhub  | [I 2026-03-12 20:10:31.490 JupyterHub log:192] 200 POST /hub/api/oauth2/token (admin@127.0.0.1) 9.88ms
+jupyterhub  | [D 2026-03-12 20:10:31.491 JupyterHub base:366] Recording first activity for <APIToken('01iv...', user='admin', client_id='jupyterhub-user-admin')>
+jupyterhub  | [I 2026-03-12 20:10:31.492 JupyterHub log:192] 200 GET /hub/api/user (admin@127.0.0.1) 1.97ms
+jupyterhub  | [I 2026-03-12 20:10:31.492 ServerApp] Logged-in user admin
+jupyterhub  | [I 2026-03-12 20:10:31.493 ServerApp] Setting new xsrf cookie for b'9e225491c1c34fa2b5170c0959d7c261:1540a12fde477627a3246620e60cab304a4092f5fb8325512f0fcec5d83dba99' {'path': '/user/admin/'}
+jupyterhub  | [W 2026-03-12 20:10:31.493 ServerApp] Skipping XSRF check for insecure request GET /user/admin/oauth_callback
+jupyterhub  | [I 2026-03-12 20:10:31.493 ServerApp] 302 GET /user/admin/oauth_callback?code=[secret]&state=[secret] -> /user/admin/lab (admin@151.101.64.223) 13.72ms
+jupyterhub  | [W 2026-03-12 20:10:31.495 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab
+jupyterhub  | [I 2026-03-12 20:10:31.498 ServerApp] 200 GET /user/admin/lab (admin@151.101.64.223) 2.76ms
+jupyterhub  | [I 2026-03-12 20:10:31.501 ServerApp] Skipped non-installed server(s): basedpyright, bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyrefly, pyright, python-language-server, python-lsp-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
+jupyterhub  | [W 2026-03-12 20:10:31.510 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/main.60c74ae570d773ed6e71.js
+jupyterhub  | [W 2026-03-12 20:10:31.515 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/jupyterlab_pygments/static/remoteEntry.5cbb9d2323598fbda535.js
+jupyterhub  | [W 2026-03-12 20:10:31.516 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/@jupyter-notebook/lab-extension/static/remoteEntry.8f7f432125caeb45a22b.js
+jupyterhub  | [W 2026-03-12 20:10:31.522 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/jlab_core.4dbfff320e72a6aecd81.js
+jupyterhub  | [W 2026-03-12 20:10:31.533 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/1096.dd4c563e0483cbbeb9c9.js
+jupyterhub  | [W 2026-03-12 20:10:31.535 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/3824.5e23be1e37fce5b7c6b3.js
+jupyterhub  | [W 2026-03-12 20:10:31.542 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/5606.e03dfa10c124a03f36ba.js
+jupyterhub  | [W 2026-03-12 20:10:31.548 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/4728.56c0b9d87316b2fa012e.js
+jupyterhub  | [W 2026-03-12 20:10:31.549 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/9652.a8d2e5854bcae4d40041.js
+jupyterhub  | [W 2026-03-12 20:10:31.551 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/9085.5166de90b51ca2ba9f0c.js
+jupyterhub  | [W 2026-03-12 20:10:31.552 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/5829.70f92b191f8ff1181e69.js
+jupyterhub  | [W 2026-03-12 20:10:31.552 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/6540.51c00e890179a4832552.js
+jupyterhub  | [W 2026-03-12 20:10:31.555 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/2794.05495c139ed000b57598.js
+jupyterhub  | [W 2026-03-12 20:10:31.556 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/5090.404be96d8a6eae1e719a.js
+jupyterhub  | [W 2026-03-12 20:10:31.556 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/2576.b98b7b23adeec4cb6932.js
+jupyterhub  | [W 2026-03-12 20:10:31.558 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/2590.99e505d19b964439aa31.js
+jupyterhub  | [W 2026-03-12 20:10:31.559 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/232.5419cbec68e3fd0cf431.js
+jupyterhub  | [W 2026-03-12 20:10:31.560 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/961.29c067b15a524e556eed.js
+jupyterhub  | [W 2026-03-12 20:10:31.561 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/6733.c74de6d36d11ef659e12.js
+jupyterhub  | [W 2026-03-12 20:10:31.562 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/3282.22e78350d54fcaf3c6c8.js
+jupyterhub  | [W 2026-03-12 20:10:31.565 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/1219.b5630aa3a46050fddc27.js
+jupyterhub  | [W 2026-03-12 20:10:31.567 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/1445.a0e099c27d073217031a.js
+jupyterhub  | [W 2026-03-12 20:10:31.568 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/8002.bc21952ae1e49fe8805a.js
+jupyterhub  | [W 2026-03-12 20:10:31.569 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/5521.8d4f6dfc471f500e4311.js
+jupyterhub  | [W 2026-03-12 20:10:31.570 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/9046.99c477ea375dcbb8c7ca.js
+jupyterhub  | [W 2026-03-12 20:10:31.571 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/6439.d27a57f5d931887cff6a.js
+jupyterhub  | [W 2026-03-12 20:10:31.572 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/2641.d5c872a565f1fe2c3bec.js
+jupyterhub  | [W 2026-03-12 20:10:31.573 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/9296.d85e411246b128c4a4ef.js
+jupyterhub  | [W 2026-03-12 20:10:31.574 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/6003.56fcb9350b7d9e41a5c1.js
+jupyterhub  | [W 2026-03-12 20:10:31.574 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/4266.155b468271987c81d948.js
+jupyterhub  | [W 2026-03-12 20:10:31.579 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/1423.b6936536b4deed7b0d2a.js
+jupyterhub  | [W 2026-03-12 20:10:31.581 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/1268.e75d8a6dd557ac8957ca.js
+jupyterhub  | [W 2026-03-12 20:10:31.581 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/1208.03b1cd7b9f23ade1f01d.js
+jupyterhub  | [W 2026-03-12 20:10:31.583 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/7803.0c8929610218552319bf.js
+jupyterhub  | [W 2026-03-12 20:10:31.583 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/4353.8d65b5f666b9cad70164.js
+jupyterhub  | [W 2026-03-12 20:10:31.584 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/8313.485a5b7fc2de51a38589.js
+jupyterhub  | [W 2026-03-12 20:10:31.585 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/2957.bc5eb9549a0b15c44916.js
+jupyterhub  | [W 2026-03-12 20:10:31.586 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/6281.f2d17002e22906edbbe3.js
+jupyterhub  | [W 2026-03-12 20:10:31.587 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/8778.a3883f9acac5a903d6be.js
+jupyterhub  | [W 2026-03-12 20:10:31.588 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/6896.af1d649e0efae70b7b1a.js
+jupyterhub  | [W 2026-03-12 20:10:31.588 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/5338.38c32bdfb0695f9b501f.js
+jupyterhub  | [W 2026-03-12 20:10:31.590 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/2491.6a6e20bad35edbc7c167.js
+jupyterhub  | [W 2026-03-12 20:10:31.590 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/6180.42899fcce4dd3bb28bc4.js
+jupyterhub  | [W 2026-03-12 20:10:31.652 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/jupyterlab_pygments/static/568.1e2faa2ba0bbe59c4780.js
+jupyterhub  | [W 2026-03-12 20:10:31.653 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/@jupyter-notebook/lab-extension/static/928.32289e939599cb9d5a82.js
+jupyterhub  | [W 2026-03-12 20:10:31.654 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/jupyterlab_pygments/static/747.67662283a5707eeb4d4c.js
+jupyterhub  | [W 2026-03-12 20:10:31.655 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/@jupyter-notebook/lab-extension/static/263.c1702b992200a3565193.js
+jupyterhub  | [W 2026-03-12 20:10:31.656 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/@jupyter-notebook/lab-extension/static/568.e87c941eabb69f3b764b.js
+jupyterhub  | [W 2026-03-12 20:10:31.657 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/@jupyter-notebook/lab-extension/static/93.eae3497dd223d842d198.js
+jupyterhub  | [I 2026-03-12 20:10:31.701 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346231691 (admin@151.101.64.223) 6.29ms
+jupyterhub  | [I 2026-03-12 20:10:31.702 ServerApp] 200 GET /user/admin/api/me?1773346231692 (admin@151.101.64.223) 0.40ms
+jupyterhub  | [I 2026-03-12 20:10:31.725 ServerApp] 200 GET /user/admin/lab/api/settings?1773346231697 (admin@151.101.64.223) 23.74ms
+jupyterhub  | [W 2026-03-12 20:10:31.726 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/favicons/favicon.ico
+jupyterhub  | [I 2026-03-12 20:10:31.727 ServerApp] 200 GET /user/admin/api/kernels?1773346231697 (admin@151.101.64.223) 24.01ms
+jupyterhub  | [I 2026-03-12 20:10:31.727 ServerApp] 200 GET /user/admin/api/terminals?1773346231697 (admin@151.101.64.223) 24.20ms
+jupyterhub  | [I 2026-03-12 20:10:31.729 ServerApp] 200 GET /user/admin/api/sessions?1773346231697 (admin@151.101.64.223) 0.72ms
+jupyterhub  | [W 2026-03-12 20:10:31.729 ServerApp] Skipping XSRF check for insecure request GET /user/admin/api/events/subscribe
+jupyterhub  | [I 2026-03-12 20:10:31.730 ServerApp] 101 GET /user/admin/api/events/subscribe (admin@151.101.64.223) 1.41ms
+jupyterhub  | [I 2026-03-12 20:10:31.731 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346231701 (admin@151.101.64.223) 1.65ms
+jupyterhub  | [I 2026-03-12 20:10:31.731 ServerApp] 200 GET /user/admin/api/me?1773346231701 (admin@151.101.64.223) 1.68ms
+jupyterhub  | [I 2026-03-12 20:10:31.732 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346231698 (admin@151.101.64.223) 1.73ms
+jupyterhub  | [I 2026-03-12 20:10:31.772 ServerApp] 200 GET /user/admin/lab/api/translations/default?1773346231763 (admin@151.101.64.223) 5.40ms
+jupyterhub  | [I 2026-03-12 20:10:31.776 ServerApp] 200 GET /user/admin/api/config/jupyterlabapputilsextensionannouncements?1773346231773 (admin@151.101.64.223) 0.74ms
+jupyterhub  | [I 2026-03-12 20:10:31.790 ServerApp] 200 GET /user/admin/lsp/status?1773346231784 (admin@151.101.64.223) 2.64ms
+jupyterhub  | [I 2026-03-12 20:10:31.808 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/codemirror-extension:plugin?1773346231803 (admin@151.101.64.223) 2.03ms
+jupyterhub  | [I 2026-03-12 20:10:31.812 ServerApp] 200 GET /user/admin/lab/api/translations?1773346231798 (admin@151.101.64.223) 11.61ms
+jupyterhub  | [W 2026-03-12 20:10:31.867 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/api/themes/@jupyterlab/theme-light-extension/index.css
+jupyterhub  | [I 2026-03-12 20:10:32.245 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346232238 (admin@151.101.64.223) 3.84ms
+jupyterhub  | [I 2026-03-12 20:10:32.269 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/docmanager-extension:plugin?1773346232264 (admin@151.101.64.223) 1.75ms
+jupyterhub  | [I 2026-03-12 20:10:32.272 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/notebook-extension:panel?1773346232266 (admin@151.101.64.223) 2.33ms
+jupyterhub  | [I 2026-03-12 20:10:32.298 ServerApp] 200 GET /user/admin/lab/api/workspaces/default?1773346232294 (admin@151.101.64.223) 0.50ms
+jupyterhub  | [I 2026-03-12 20:10:32.323 ServerApp] 200 GET /user/admin/lab/api/settings?ids_only=true&1773346232317 (admin@151.101.64.223) 2.30ms
+jupyterhub  | [W 2026-03-12 20:10:32.323 ServerApp] Skipping XSRF check for insecure request GET /user/admin/static/lab/3111.33574d9124842f355bce.js
+jupyterhub  | [I 2026-03-12 20:10:32.468 LabApp] Build is up to date
+jupyterhub  | [I 2026-03-12 20:10:32.468 ServerApp] 200 GET /user/admin/lab/api/build?1773346232189 (admin@151.101.64.223) 271.67ms
+jupyterhub  | [I 2026-03-12 20:10:33.331 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346233318 (admin@151.101.64.223) 3.25ms
+jupyterhub  | [I 2026-03-12 20:10:33.344 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346233333 (admin@151.101.64.223) 4.85ms
+jupyterhub  | [W 2026-03-12 20:10:33.383 ServerApp] Skipping XSRF check for insecure request GET /user/admin/kernelspecs/python3/logo-svg.svg
+jupyterhub  | [I 2026-03-12 20:10:33.890 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346233882 (admin@151.101.64.223) 1.97ms
+jupyterhub  | [I 2026-03-12 20:10:41.775 ServerApp] 200 GET /user/admin/api/terminals?1773346241765 (admin@151.101.64.223) 1.60ms
+jupyterhub  | [I 2026-03-12 20:10:41.777 ServerApp] 200 GET /user/admin/api/kernels?1773346241764 (admin@151.101.64.223) 1.50ms
+jupyterhub  | [I 2026-03-12 20:10:41.780 ServerApp] 200 GET /user/admin/api/sessions?1773346241765 (admin@151.101.64.223) 2.65ms
+jupyterhub  | [I 2026-03-12 20:10:41.783 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346241766 (admin@151.101.64.223) 2.31ms
+jupyterhub  | [I 2026-03-12 20:10:42.392 JupyterHub log:192] 302 GET / -> /hub/ (@151.101.64.223) 1.02ms
+jupyterhub  | [I 2026-03-12 20:10:42.407 JupyterHub log:192] 302 GET /hub/ -> /user/admin/ (admin@151.101.64.223) 9.58ms
+jupyterhub  | [I 2026-03-12 20:10:42.413 ServerApp] 302 GET /user/admin/ -> /user/admin/lab? (@151.101.64.223) 0.83ms
+jupyterhub  | [W 2026-03-12 20:10:42.417 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab
+jupyterhub  | [I 2026-03-12 20:10:42.421 ServerApp] 200 GET /user/admin/lab (admin@151.101.64.223) 4.44ms
+jupyterhub  | [W 2026-03-12 20:10:42.435 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/jupyterlab_pygments/static/remoteEntry.5cbb9d2323598fbda535.js
+jupyterhub  | [W 2026-03-12 20:10:42.436 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/@jupyter-notebook/lab-extension/static/remoteEntry.8f7f432125caeb45a22b.js
+jupyterhub  | [W 2026-03-12 20:10:42.499 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/jupyterlab_pygments/static/568.1e2faa2ba0bbe59c4780.js
+jupyterhub  | [W 2026-03-12 20:10:42.500 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/@jupyter-notebook/lab-extension/static/928.32289e939599cb9d5a82.js
+jupyterhub  | [W 2026-03-12 20:10:42.502 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/@jupyter-notebook/lab-extension/static/568.e87c941eabb69f3b764b.js
+jupyterhub  | [W 2026-03-12 20:10:42.503 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/jupyterlab_pygments/static/747.67662283a5707eeb4d4c.js
+jupyterhub  | [W 2026-03-12 20:10:42.504 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/@jupyter-notebook/lab-extension/static/263.c1702b992200a3565193.js
+jupyterhub  | [W 2026-03-12 20:10:42.505 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/extensions/@jupyter-notebook/lab-extension/static/93.eae3497dd223d842d198.js
+jupyterhub  | [I 2026-03-12 20:10:42.509 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346242508 (admin@151.101.64.223) 0.69ms
+jupyterhub  | [I 2026-03-12 20:10:42.510 ServerApp] 200 GET /user/admin/api/me?1773346242508 (admin@151.101.64.223) 0.93ms
+jupyterhub  | [I 2026-03-12 20:10:42.535 ServerApp] 200 GET /user/admin/lab/api/settings?1773346242510 (admin@151.101.64.223) 23.38ms
+jupyterhub  | [I 2026-03-12 20:10:42.536 ServerApp] 200 GET /user/admin/api/kernels?1773346242510 (admin@151.101.64.223) 1.15ms
+jupyterhub  | [I 2026-03-12 20:10:42.537 ServerApp] 200 GET /user/admin/api/terminals?1773346242510 (admin@151.101.64.223) 2.01ms
+jupyterhub  | [I 2026-03-12 20:10:42.538 ServerApp] 200 GET /user/admin/api/sessions?1773346242510 (admin@151.101.64.223) 2.74ms
+jupyterhub  | [W 2026-03-12 20:10:42.539 ServerApp] Skipping XSRF check for insecure request GET /user/admin/api/events/subscribe
+jupyterhub  | [I 2026-03-12 20:10:42.540 ServerApp] 101 GET /user/admin/api/events/subscribe (admin@151.101.64.223) 4.60ms
+jupyterhub  | [I 2026-03-12 20:10:42.542 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346242511 (admin@151.101.64.223) 3.41ms
+jupyterhub  | [I 2026-03-12 20:10:42.543 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346242511 (admin@151.101.64.223) 4.04ms
+jupyterhub  | [I 2026-03-12 20:10:42.544 ServerApp] 200 GET /user/admin/api/me?1773346242512 (admin@151.101.64.223) 0.48ms
+jupyterhub  | [I 2026-03-12 20:10:42.572 ServerApp] 200 GET /user/admin/lab/api/translations/default?1773346242564 (admin@151.101.64.223) 6.16ms
+jupyterhub  | [I 2026-03-12 20:10:42.576 ServerApp] 200 GET /user/admin/api/config/jupyterlabapputilsextensionannouncements?1773346242574 (admin@151.101.64.223) 1.09ms
+jupyterhub  | [I 2026-03-12 20:10:42.584 ServerApp] 200 GET /user/admin/lsp/status?1773346242581 (admin@151.101.64.223) 2.21ms
+jupyterhub  | [I 2026-03-12 20:10:42.599 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/codemirror-extension:plugin?1773346242594 (admin@151.101.64.223) 1.73ms
+jupyterhub  | [I 2026-03-12 20:10:42.600 ServerApp] 200 GET /user/admin/lab/api/translations?1773346242591 (admin@151.101.64.223) 8.29ms
+jupyterhub  | [W 2026-03-12 20:10:42.662 ServerApp] Skipping XSRF check for insecure request GET /user/admin/lab/api/themes/@jupyterlab/theme-light-extension/index.css
+jupyterhub  | [I 2026-03-12 20:10:42.873 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346242870 (admin@151.101.64.223) 1.82ms
+jupyterhub  | [I 2026-03-12 20:10:42.891 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/docmanager-extension:plugin?1773346242887 (admin@151.101.64.223) 1.88ms
+jupyterhub  | [I 2026-03-12 20:10:42.893 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/notebook-extension:panel?1773346242888 (admin@151.101.64.223) 1.94ms
+jupyterhub  | [I 2026-03-12 20:10:42.913 ServerApp] 200 GET /user/admin/lab/api/workspaces/default?1773346242911 (admin@151.101.64.223) 0.60ms
+jupyterhub  | [I 2026-03-12 20:10:42.937 ServerApp] 200 GET /user/admin/lab/api/settings?ids_only=true&1773346242933 (admin@151.101.64.223) 2.28ms
+jupyterhub  | [I 2026-03-12 20:10:43.096 LabApp] Build is up to date
+jupyterhub  | [I 2026-03-12 20:10:43.096 ServerApp] 200 GET /user/admin/lab/api/build?1773346242836 (admin@151.101.64.223) 256.29ms
+jupyterhub  | [I 2026-03-12 20:10:43.938 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346243935 (admin@151.101.64.223) 0.88ms
+jupyterhub  | [I 2026-03-12 20:10:43.943 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346243941 (admin@151.101.64.223) 1.34ms
+jupyterhub  | [W 2026-03-12 20:10:43.971 ServerApp] Skipping XSRF check for insecure request GET /user/admin/kernelspecs/python3/logo-svg.svg
+jupyterhub  | [I 2026-03-12 20:10:44.478 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346244472 (admin@151.101.64.223) 1.82ms
+jupyterhub  | [I 2026-03-12 20:10:52.577 ServerApp] 200 GET /user/admin/api/kernels?1773346252566 (admin@151.101.64.223) 2.16ms
+jupyterhub  | [I 2026-03-12 20:10:52.579 ServerApp] 200 GET /user/admin/api/terminals?1773346252567 (admin@151.101.64.223) 1.44ms
+jupyterhub  | [I 2026-03-12 20:10:52.581 ServerApp] 200 GET /user/admin/api/sessions?1773346252567 (admin@151.101.64.223) 1.54ms
+jupyterhub  | [I 2026-03-12 20:10:52.582 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346252567 (admin@151.101.64.223) 2.47ms
+jupyterhub  | [I 2026-03-12 20:10:53.958 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346253947 (admin@151.101.64.223) 5.12ms
+jupyterhub  | [I 2026-03-12 20:10:54.470 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346254464 (admin@151.101.64.223) 1.52ms
+jupyterhub  | [I 2026-03-12 20:10:56.113 JupyterHub log:192] 302 GET / -> /hub/ (@151.101.64.223) 1.43ms
+jupyterhub  | [I 2026-03-12 20:10:56.124 JupyterHub log:192] 302 GET /hub/ -> /user/admin/ (admin@151.101.64.223) 4.61ms
+jupyterhub  | [I 2026-03-12 20:10:56.127 ServerApp] 302 GET /user/admin/ -> /user/admin/lab? (@151.101.64.223) 0.40ms
+jupyterhub  | [I 2026-03-12 20:10:56.129 ServerApp] 302 GET /user/admin/lab -> /hub/api/oauth2/authorize?client_id=jupyterhub-user-admin&redirect_uri=%2Fuser%2Fadmin%2Foauth_callback&response_type=code&state=[secret] (@151.101.64.223) 0.79ms
+jupyterhub  | [D 2026-03-12 20:10:56.134 JupyterHub provider:421] Validating client id jupyterhub-user-admin
+jupyterhub  | [D 2026-03-12 20:10:56.134 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:362] Validating redirection uri /user/admin/oauth_callback for client jupyterhub-user-admin.
+jupyterhub  | [D 2026-03-12 20:10:56.134 oauthlib.oauth2.rfc6749.grant_types.base base:228] Using provided redirect_uri /user/admin/oauth_callback
+jupyterhub  | [D 2026-03-12 20:10:56.134 JupyterHub provider:497] validate_redirect_uri: client_id=jupyterhub-user-admin, redirect_uri=/user/admin/oauth_callback
+jupyterhub  | [D 2026-03-12 20:10:56.134 oauthlib.oauth2.rfc6749.grant_types.base base:172] Validating access to scopes ['read:users:name!user', 'access:servers!server=admin/', 'read:users:groups!user'] for client 'jupyterhub-user-admin' (<OAuthClient(identifier='jupyterhub-user-admin')>).
+jupyterhub  | [D 2026-03-12 20:10:56.135 JupyterHub provider:624] Allowing request for scope(s) for jupyterhub-user-admin:  read:users:name!user,access:servers!server=admin/,read:users:groups!user
+jupyterhub  | [D 2026-03-12 20:10:56.135 JupyterHub auth:326] Skipping oauth confirmation for <User(admin 1/1 running)> accessing Server at /user/admin/
+jupyterhub  | [D 2026-03-12 20:10:56.135 oauthlib.oauth2.rfc6749.endpoints.authorization authorization:98] Dispatching response_type code request to <oauthlib.oauth2.rfc6749.grant_types.authorization_code.AuthorizationCodeGrant object at 0xffffa96c1be0>.
+jupyterhub  | [D 2026-03-12 20:10:56.136 JupyterHub provider:421] Validating client id jupyterhub-user-admin
+jupyterhub  | [D 2026-03-12 20:10:56.137 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:362] Validating redirection uri /user/admin/oauth_callback for client jupyterhub-user-admin.
+jupyterhub  | [D 2026-03-12 20:10:56.137 oauthlib.oauth2.rfc6749.grant_types.base base:228] Using provided redirect_uri /user/admin/oauth_callback
+jupyterhub  | [D 2026-03-12 20:10:56.137 JupyterHub provider:497] validate_redirect_uri: client_id=jupyterhub-user-admin, redirect_uri=/user/admin/oauth_callback
+jupyterhub  | [D 2026-03-12 20:10:56.137 oauthlib.oauth2.rfc6749.grant_types.base base:172] Validating access to scopes {'read:users:name!user', 'access:servers!server=admin/', 'read:users:groups!user'} for client 'jupyterhub-user-admin' (<OAuthClient(identifier='jupyterhub-user-admin')>).
+jupyterhub  | [D 2026-03-12 20:10:56.137 JupyterHub provider:624] Allowing request for scope(s) for jupyterhub-user-admin:  read:users:name!user,access:servers!server=admin/,read:users:groups!user
+jupyterhub  | [D 2026-03-12 20:10:56.137 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:245] Pre resource owner authorization validation ok for <oauthlib.Request SANITIZED>.
+jupyterhub  | [D 2026-03-12 20:10:56.137 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:170] Created authorization code grant {'code': 'JwQI271oaMdiWZcPTwonbCJj9gFU0Z', 'state': '4xADah1iO3-_YUpOyBMakw'} for request <oauthlib.Request SANITIZED>.
+jupyterhub  | [D 2026-03-12 20:10:56.137 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:277] Saving grant {'code': 'JwQI271oaMdiWZcPTwonbCJj9gFU0Z', 'state': '4xADah1iO3-_YUpOyBMakw'} for <oauthlib.Request SANITIZED>.
+jupyterhub  | [D 2026-03-12 20:10:56.137 JupyterHub provider:247] Saving authorization code jupyterhub-user-admin, JwQ..., (), {}
+jupyterhub  | [I 2026-03-12 20:10:56.141 JupyterHub log:192] 302 GET /hub/api/oauth2/authorize?client_id=jupyterhub-user-admin&redirect_uri=%2Fuser%2Fadmin%2Foauth_callback&response_type=code&state=[secret] -> /user/admin/oauth_callback?code=[secret]&state=[secret] (admin@151.101.64.223) 9.57ms
+jupyterhub  | [D 2026-03-12 20:10:56.145 oauthlib.oauth2.rfc6749.endpoints.token token:112] Dispatching grant_type authorization_code request to <oauthlib.oauth2.rfc6749.grant_types.authorization_code.AuthorizationCodeGrant object at 0xffffa96c1be0>.
+jupyterhub  | [D 2026-03-12 20:10:56.145 JupyterHub provider:58] authenticate_client <oauthlib.Request SANITIZED>
+jupyterhub  | [D 2026-03-12 20:10:56.147 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:532] Using provided redirect_uri /user/admin/oauth_callback
+jupyterhub  | [D 2026-03-12 20:10:56.147 JupyterHub provider:117] confirm_redirect_uri: client_id=jupyterhub-user-admin, redirect_uri=/user/admin/oauth_callback
+jupyterhub  | [D 2026-03-12 20:10:56.147 oauthlib.oauth2.rfc6749.grant_types.authorization_code authorization_code:301] Token request validation ok for <oauthlib.Request SANITIZED>.
+jupyterhub  | [D 2026-03-12 20:10:56.147 JupyterHub provider:345] Saving bearer token {'access_token': 'REDACTED', 'expires_in': 1209600, 'token_type': 'Bearer', 'scope': 'read:users:name!user access:servers!server=admin/ read:users:groups!user', 'refresh_token': 'REDACTED'}
+jupyterhub  | [D 2026-03-12 20:10:56.149 JupyterHub provider:205] Deleting oauth code JwQ... for jupyterhub-user-admin
+jupyterhub  | [I 2026-03-12 20:10:56.151 JupyterHub log:192] 200 POST /hub/api/oauth2/token (admin@127.0.0.1) 7.19ms
+jupyterhub  | [D 2026-03-12 20:10:56.152 JupyterHub base:366] Recording first activity for <APIToken('BdMd...', user='admin', client_id='jupyterhub-user-admin')>
+jupyterhub  | [I 2026-03-12 20:10:56.154 JupyterHub log:192] 200 GET /hub/api/user (admin@127.0.0.1) 2.58ms
+jupyterhub  | [I 2026-03-12 20:10:56.154 ServerApp] Logged-in user admin
+jupyterhub  | [I 2026-03-12 20:10:56.154 ServerApp] Setting new xsrf cookie for b'aa0c09597fbc4be69589cc17ab36f06a:0e9a0c93834b661e4b39cc97f1a1481b4881e21b64a782ba47598714479b7fc3' {'path': '/user/admin/'}
+jupyterhub  | [I 2026-03-12 20:10:56.155 ServerApp] 302 GET /user/admin/oauth_callback?code=[secret]&state=[secret] -> /user/admin/lab (admin@151.101.64.223) 11.90ms
+jupyterhub  | [I 2026-03-12 20:10:56.158 ServerApp] 200 GET /user/admin/lab (admin@151.101.64.223) 1.80ms
+jupyterhub  | [I 2026-03-12 20:10:56.490 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346256488 (admin@151.101.64.223) 0.91ms
+jupyterhub  | [I 2026-03-12 20:10:56.491 ServerApp] 200 GET /user/admin/api/me?1773346256488 (admin@151.101.64.223) 0.63ms
+jupyterhub  | [I 2026-03-12 20:10:56.516 ServerApp] 200 GET /user/admin/lab/api/settings?1773346256492 (admin@151.101.64.223) 22.63ms
+jupyterhub  | [W 2026-03-12 20:10:56.518 ServerApp] Skipping XSRF check for insecure request GET /user/admin/api/events/subscribe
+jupyterhub  | [I 2026-03-12 20:10:56.518 ServerApp] 101 GET /user/admin/api/events/subscribe (admin@151.101.64.223) 1.58ms
+jupyterhub  | [I 2026-03-12 20:10:56.519 ServerApp] 200 GET /user/admin/api/kernels?1773346256495 (admin@151.101.64.223) 1.70ms
+jupyterhub  | [I 2026-03-12 20:10:56.519 ServerApp] 200 GET /user/admin/api/terminals?1773346256495 (admin@151.101.64.223) 1.99ms
+jupyterhub  | [I 2026-03-12 20:10:56.520 ServerApp] 200 GET /user/admin/api/sessions?1773346256495 (admin@151.101.64.223) 2.87ms
+jupyterhub  | [I 2026-03-12 20:10:56.521 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346256496 (admin@151.101.64.223) 3.90ms
+jupyterhub  | [I 2026-03-12 20:10:56.523 ServerApp] 200 GET /user/admin/api/me?1773346256496 (admin@151.101.64.223) 0.77ms
+jupyterhub  | [I 2026-03-12 20:10:56.523 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346256496 (admin@151.101.64.223) 0.89ms
+jupyterhub  | [I 2026-03-12 20:10:56.562 ServerApp] 200 GET /user/admin/lab/api/translations/default?1773346256553 (admin@151.101.64.223) 6.06ms
+jupyterhub  | [I 2026-03-12 20:10:56.566 ServerApp] 200 GET /user/admin/api/config/jupyterlabapputilsextensionannouncements?1773346256565 (admin@151.101.64.223) 0.70ms
+jupyterhub  | [I 2026-03-12 20:10:56.583 ServerApp] 200 GET /user/admin/lsp/status?1773346256577 (admin@151.101.64.223) 2.81ms
+jupyterhub  | [I 2026-03-12 20:10:56.596 ServerApp] 200 GET /user/admin/lab/api/translations?1773346256591 (admin@151.101.64.223) 4.38ms
+jupyterhub  | [I 2026-03-12 20:10:56.598 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/codemirror-extension:plugin?1773346256596 (admin@151.101.64.223) 1.40ms
+jupyterhub  | [I 2026-03-12 20:10:57.030 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346257027 (admin@151.101.64.223) 1.77ms
+jupyterhub  | [I 2026-03-12 20:10:57.058 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/docmanager-extension:plugin?1773346257054 (admin@151.101.64.223) 2.32ms
+jupyterhub  | [I 2026-03-12 20:10:57.060 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/notebook-extension:panel?1773346257056 (admin@151.101.64.223) 2.04ms
+jupyterhub  | [I 2026-03-12 20:10:57.088 ServerApp] 200 GET /user/admin/lab/api/workspaces/default?1773346257086 (admin@151.101.64.223) 0.67ms
+jupyterhub  | [I 2026-03-12 20:10:57.118 ServerApp] 200 GET /user/admin/lab/api/settings?ids_only=true&1773346257115 (admin@151.101.64.223) 2.19ms
+jupyterhub  | [I 2026-03-12 20:10:57.257 LabApp] Build is up to date
+jupyterhub  | [I 2026-03-12 20:10:57.258 ServerApp] 200 GET /user/admin/lab/api/build?1773346256978 (admin@151.101.64.223) 273.52ms
+jupyterhub  | [I 2026-03-12 20:10:58.117 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346258114 (admin@151.101.64.223) 0.83ms
+jupyterhub  | [I 2026-03-12 20:10:58.124 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346258120 (admin@151.101.64.223) 1.70ms
+jupyterhub  | [I 2026-03-12 20:10:58.661 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346258652 (admin@151.101.64.223) 2.15ms
+jupyterhub  | [I 2026-03-12 20:10:59.984 JupyterHub log:192] 302 GET / -> /hub/ (@151.101.64.223) 1.39ms
+jupyterhub  | [I 2026-03-12 20:10:59.996 JupyterHub log:192] 302 GET /hub/ -> /user/admin/ (admin@151.101.64.223) 4.43ms
+jupyterhub  | [I 2026-03-12 20:11:00.000 ServerApp] 302 GET /user/admin/ -> /user/admin/lab? (@151.101.64.223) 0.72ms
+jupyterhub  | [I 2026-03-12 20:11:00.006 ServerApp] 200 GET /user/admin/lab (admin@151.101.64.223) 2.57ms
+jupyterhub  | [I 2026-03-12 20:11:00.443 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346260440 (admin@151.101.64.223) 1.47ms
+jupyterhub  | [I 2026-03-12 20:11:00.445 ServerApp] 200 GET /user/admin/api/me?1773346260440 (admin@151.101.64.223) 0.75ms
+jupyterhub  | [I 2026-03-12 20:11:00.472 ServerApp] 200 GET /user/admin/lab/api/settings?1773346260444 (admin@151.101.64.223) 26.89ms
+jupyterhub  | [I 2026-03-12 20:11:00.474 ServerApp] 200 GET /user/admin/api/kernels?1773346260446 (admin@151.101.64.223) 1.26ms
+jupyterhub  | [I 2026-03-12 20:11:00.474 ServerApp] 200 GET /user/admin/api/terminals?1773346260446 (admin@151.101.64.223) 1.18ms
+jupyterhub  | [I 2026-03-12 20:11:00.475 ServerApp] 200 GET /user/admin/api/sessions?1773346260446 (admin@151.101.64.223) 1.53ms
+jupyterhub  | [I 2026-03-12 20:11:00.475 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346260446 (admin@151.101.64.223) 1.93ms
+jupyterhub  | [I 2026-03-12 20:11:00.477 ServerApp] 200 GET /user/admin/lab/workspaces/auto-V?reset (admin@151.101.64.223) 3.26ms
+jupyterhub  | [I 2026-03-12 20:11:00.478 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346260448 (admin@151.101.64.223) 1.24ms
+jupyterhub  | [I 2026-03-12 20:11:00.478 ServerApp] 200 GET /user/admin/api/me?1773346260448 (admin@151.101.64.223) 1.22ms
+jupyterhub  | [I 2026-03-12 20:11:00.534 ServerApp] 200 GET /user/admin/lab/api/translations/default?1773346260523 (admin@151.101.64.223) 8.91ms
+jupyterhub  | [I 2026-03-12 20:11:00.580 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346260579 (admin@151.101.64.223) 0.58ms
+jupyterhub  | [I 2026-03-12 20:11:00.581 ServerApp] 200 GET /user/admin/api/me?1773346260579 (admin@151.101.64.223) 0.32ms
+jupyterhub  | [I 2026-03-12 20:11:00.605 ServerApp] 200 GET /user/admin/lab/api/settings?1773346260581 (admin@151.101.64.223) 22.41ms
+jupyterhub  | [I 2026-03-12 20:11:00.606 ServerApp] 200 GET /user/admin/api/kernels?1773346260582 (admin@151.101.64.223) 1.09ms
+jupyterhub  | [I 2026-03-12 20:11:00.607 ServerApp] 200 GET /user/admin/api/terminals?1773346260582 (admin@151.101.64.223) 1.23ms
+jupyterhub  | [I 2026-03-12 20:11:00.607 ServerApp] 200 GET /user/admin/api/sessions?1773346260582 (admin@151.101.64.223) 1.36ms
+jupyterhub  | [I 2026-03-12 20:11:00.608 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346260582 (admin@151.101.64.223) 1.93ms
+jupyterhub  | [I 2026-03-12 20:11:00.609 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346260582 (admin@151.101.64.223) 1.10ms
+jupyterhub  | [I 2026-03-12 20:11:00.609 ServerApp] 200 GET /user/admin/api/me?1773346260582 (admin@151.101.64.223) 0.28ms
+jupyterhub  | [I 2026-03-12 20:11:00.645 ServerApp] 200 GET /user/admin/lab/api/translations/default?1773346260637 (admin@151.101.64.223) 6.11ms
+jupyterhub  | [I 2026-03-12 20:11:00.647 ServerApp] 200 GET /user/admin/api/config/jupyterlabapputilsextensionannouncements?1773346260646 (admin@151.101.64.223) 0.57ms
+jupyterhub  | [I 2026-03-12 20:11:00.658 ServerApp] 200 GET /user/admin/lsp/status?1773346260656 (admin@151.101.64.223) 1.35ms
+jupyterhub  | [I 2026-03-12 20:11:00.677 ServerApp] 200 GET /user/admin/lab/api/translations?1773346260672 (admin@151.101.64.223) 3.18ms
+jupyterhub  | [I 2026-03-12 20:11:00.682 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/codemirror-extension:plugin?1773346260681 (admin@151.101.64.223) 1.05ms
+jupyterhub  | [I 2026-03-12 20:11:01.020 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346261017 (admin@151.101.64.223) 1.71ms
+jupyterhub  | [I 2026-03-12 20:11:01.043 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/docmanager-extension:plugin?1773346261040 (admin@151.101.64.223) 1.73ms
+jupyterhub  | [I 2026-03-12 20:11:01.045 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/notebook-extension:panel?1773346261042 (admin@151.101.64.223) 1.78ms
+jupyterhub  | [I 2026-03-12 20:11:01.108 ServerApp] 200 GET /user/admin/lab/api/settings?ids_only=true&1773346261104 (admin@151.101.64.223) 2.38ms
+jupyterhub  | [I 2026-03-12 20:11:01.226 LabApp] Build is up to date
+jupyterhub  | [I 2026-03-12 20:11:01.226 ServerApp] 200 GET /user/admin/lab/api/build?1773346260966 (admin@151.101.64.223) 254.88ms
+jupyterhub  | [I 2026-03-12 20:11:02.238 JupyterHub log:192] 302 GET /hub/ -> /user/admin/ (admin@151.101.64.223) 12.30ms
+jupyterhub  | [I 2026-03-12 20:11:02.243 ServerApp] 302 GET /user/admin/ -> /user/admin/lab? (@151.101.64.223) 0.75ms
+jupyterhub  | [I 2026-03-12 20:11:02.249 ServerApp] 200 GET /user/admin/lab (admin@151.101.64.223) 2.98ms
+jupyterhub  | [I 2026-03-12 20:11:02.340 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346262337 (admin@151.101.64.223) 1.05ms
+jupyterhub  | [I 2026-03-12 20:11:02.341 ServerApp] 200 GET /user/admin/api/me?1773346262337 (admin@151.101.64.223) 0.63ms
+jupyterhub  | [I 2026-03-12 20:11:02.367 ServerApp] 200 GET /user/admin/lab/api/settings?1773346262339 (admin@151.101.64.223) 25.66ms
+jupyterhub  | [I 2026-03-12 20:11:02.370 ServerApp] 200 GET /user/admin/api/kernels?1773346262341 (admin@151.101.64.223) 2.01ms
+jupyterhub  | [W 2026-03-12 20:11:02.372 ServerApp] Skipping XSRF check for insecure request GET /user/admin/api/events/subscribe
+jupyterhub  | [I 2026-03-12 20:11:02.373 ServerApp] 101 GET /user/admin/api/events/subscribe (admin@151.101.64.223) 2.89ms
+jupyterhub  | [I 2026-03-12 20:11:02.373 ServerApp] 200 GET /user/admin/api/terminals?1773346262341 (admin@151.101.64.223) 3.09ms
+jupyterhub  | [I 2026-03-12 20:11:02.374 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346262342 (admin@151.101.64.223) 3.19ms
+jupyterhub  | [I 2026-03-12 20:11:02.375 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346262341 (admin@151.101.64.223) 3.46ms
+jupyterhub  | [I 2026-03-12 20:11:02.375 ServerApp] 200 GET /user/admin/api/sessions?1773346262341 (admin@151.101.64.223) 3.70ms
+jupyterhub  | [I 2026-03-12 20:11:02.376 ServerApp] 200 GET /user/admin/api/me?1773346262343 (admin@151.101.64.223) 0.59ms
+jupyterhub  | [I 2026-03-12 20:11:02.402 ServerApp] 200 GET /user/admin/lab/api/translations/default?1773346262395 (admin@151.101.64.223) 5.88ms
+jupyterhub  | [I 2026-03-12 20:11:02.406 ServerApp] 200 GET /user/admin/api/config/jupyterlabapputilsextensionannouncements?1773346262404 (admin@151.101.64.223) 0.86ms
+jupyterhub  | [I 2026-03-12 20:11:02.413 ServerApp] 200 GET /user/admin/lsp/status?1773346262410 (admin@151.101.64.223) 1.92ms
+jupyterhub  | [I 2026-03-12 20:11:02.426 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/codemirror-extension:plugin?1773346262423 (admin@151.101.64.223) 2.65ms
+jupyterhub  | [I 2026-03-12 20:11:02.427 ServerApp] 200 GET /user/admin/lab/api/translations?1773346262419 (admin@151.101.64.223) 5.87ms
+jupyterhub  | [I 2026-03-12 20:11:02.648 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346262644 (admin@151.101.64.223) 1.92ms
+jupyterhub  | [I 2026-03-12 20:11:02.665 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/docmanager-extension:plugin?1773346262662 (admin@151.101.64.223) 1.88ms
+jupyterhub  | [I 2026-03-12 20:11:02.668 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/notebook-extension:panel?1773346262663 (admin@151.101.64.223) 2.30ms
+jupyterhub  | [I 2026-03-12 20:11:02.686 ServerApp] 200 GET /user/admin/lab/api/workspaces/default?1773346262684 (admin@151.101.64.223) 0.90ms
+jupyterhub  | [I 2026-03-12 20:11:02.709 ServerApp] 200 GET /user/admin/lab/api/settings?ids_only=true&1773346262706 (admin@151.101.64.223) 2.10ms
+jupyterhub  | [I 2026-03-12 20:11:02.878 LabApp] Build is up to date
+jupyterhub  | [I 2026-03-12 20:11:02.878 ServerApp] 200 GET /user/admin/lab/api/build?1773346262615 (admin@151.101.64.223) 258.39ms
+jupyterhub  | [I 2026-03-12 20:11:02.966 ServerApp] 200 GET /user/admin/api/kernels?1773346262962 (admin@151.101.64.223) 0.56ms
+jupyterhub  | [I 2026-03-12 20:11:02.967 ServerApp] 200 GET /user/admin/api/terminals?1773346262963 (admin@151.101.64.223) 0.78ms
+jupyterhub  | [I 2026-03-12 20:11:02.968 ServerApp] 200 GET /user/admin/api/sessions?1773346262963 (admin@151.101.64.223) 0.95ms
+jupyterhub  | [I 2026-03-12 20:11:02.969 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346262964 (admin@151.101.64.223) 1.07ms
+jupyterhub  | [I 2026-03-12 20:11:03.715 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346263707 (admin@151.101.64.223) 2.34ms
+jupyterhub  | [I 2026-03-12 20:11:03.728 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346263719 (admin@151.101.64.223) 4.16ms
+jupyterhub  | [I 2026-03-12 20:11:04.261 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346264258 (admin@151.101.64.223) 0.75ms
+jupyterhub  | [I 2026-03-12 20:11:04.973 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346264963 (admin@151.101.64.223) 4.72ms
+jupyterhub  | [I 2026-03-12 20:11:05.188 JupyterHub log:192] 302 GET / -> /hub/ (@151.101.64.223) 0.94ms
+jupyterhub  | [I 2026-03-12 20:11:05.205 JupyterHub log:192] 302 GET /hub/ -> /user/admin/ (admin@151.101.64.223) 9.00ms
+jupyterhub  | [I 2026-03-12 20:11:05.210 ServerApp] 302 GET /user/admin/ -> /user/admin/lab? (@151.101.64.223) 0.65ms
+jupyterhub  | [I 2026-03-12 20:11:05.214 ServerApp] 200 GET /user/admin/lab (admin@151.101.64.223) 1.64ms
+jupyterhub  | [I 2026-03-12 20:11:05.390 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346265386 (admin@151.101.64.223) 1.45ms
+jupyterhub  | [I 2026-03-12 20:11:05.391 ServerApp] 200 GET /user/admin/api/me?1773346265386 (admin@151.101.64.223) 0.75ms
+jupyterhub  | [I 2026-03-12 20:11:05.418 ServerApp] 200 GET /user/admin/lab/api/settings?1773346265390 (admin@151.101.64.223) 26.40ms
+jupyterhub  | [I 2026-03-12 20:11:05.420 ServerApp] 200 GET /user/admin/api/terminals?1773346265393 (admin@151.101.64.223) 1.38ms
+jupyterhub  | [I 2026-03-12 20:11:05.420 ServerApp] 200 GET /user/admin/api/kernels?1773346265393 (admin@151.101.64.223) 1.49ms
+jupyterhub  | [I 2026-03-12 20:11:05.421 ServerApp] 200 GET /user/admin/api/sessions?1773346265393 (admin@151.101.64.223) 1.61ms
+jupyterhub  | [I 2026-03-12 20:11:05.421 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346265394 (admin@151.101.64.223) 2.01ms
+jupyterhub  | [I 2026-03-12 20:11:05.423 ServerApp] 200 GET /user/admin/lab/workspaces/auto-F?reset (admin@151.101.64.223) 3.29ms
+jupyterhub  | [I 2026-03-12 20:11:05.424 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346265395 (admin@151.101.64.223) 1.18ms
+jupyterhub  | [I 2026-03-12 20:11:05.424 ServerApp] 200 GET /user/admin/api/me?1773346265395 (admin@151.101.64.223) 0.93ms
+jupyterhub  | [I 2026-03-12 20:11:05.468 ServerApp] 200 GET /user/admin/lab/api/translations/default?1773346265458 (admin@151.101.64.223) 8.23ms
+jupyterhub  | [I 2026-03-12 20:11:05.511 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346265509 (admin@151.101.64.223) 0.62ms
+jupyterhub  | [I 2026-03-12 20:11:05.511 ServerApp] 200 GET /user/admin/api/me?1773346265509 (admin@151.101.64.223) 0.34ms
+jupyterhub  | [I 2026-03-12 20:11:05.535 ServerApp] 200 GET /user/admin/lab/api/settings?1773346265513 (admin@151.101.64.223) 21.57ms
+jupyterhub  | [I 2026-03-12 20:11:05.537 ServerApp] 200 GET /user/admin/api/kernels?1773346265513 (admin@151.101.64.223) 1.44ms
+jupyterhub  | [I 2026-03-12 20:11:05.538 ServerApp] 200 GET /user/admin/api/terminals?1773346265513 (admin@151.101.64.223) 1.58ms
+jupyterhub  | [I 2026-03-12 20:11:05.538 ServerApp] 200 GET /user/admin/api/sessions?1773346265513 (admin@151.101.64.223) 1.75ms
+jupyterhub  | [I 2026-03-12 20:11:05.539 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346265513 (admin@151.101.64.223) 2.12ms
+jupyterhub  | [I 2026-03-12 20:11:05.539 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346265513 (admin@151.101.64.223) 2.62ms
+jupyterhub  | [I 2026-03-12 20:11:05.540 ServerApp] 200 GET /user/admin/api/me?1773346265513 (admin@151.101.64.223) 0.31ms
+jupyterhub  | [I 2026-03-12 20:11:05.575 ServerApp] 200 GET /user/admin/lab/api/translations/default?1773346265567 (admin@151.101.64.223) 6.26ms
+jupyterhub  | [I 2026-03-12 20:11:05.578 ServerApp] 200 GET /user/admin/api/config/jupyterlabapputilsextensionannouncements?1773346265576 (admin@151.101.64.223) 0.62ms
+jupyterhub  | [I 2026-03-12 20:11:05.587 ServerApp] 200 GET /user/admin/lsp/status?1773346265585 (admin@151.101.64.223) 1.30ms
+jupyterhub  | [I 2026-03-12 20:11:05.606 ServerApp] 200 GET /user/admin/lab/api/translations?1773346265602 (admin@151.101.64.223) 3.27ms
+jupyterhub  | [I 2026-03-12 20:11:05.611 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/codemirror-extension:plugin?1773346265609 (admin@151.101.64.223) 1.15ms
+jupyterhub  | [I 2026-03-12 20:11:05.971 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346265961 (admin@151.101.64.223) 2.41ms
+jupyterhub  | [I 2026-03-12 20:11:07.017 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346267014 (admin@151.101.64.223) 1.62ms
+jupyterhub  | [I 2026-03-12 20:11:07.045 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/docmanager-extension:plugin?1773346267043 (admin@151.101.64.223) 1.67ms
+jupyterhub  | [I 2026-03-12 20:11:07.047 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/notebook-extension:panel?1773346267044 (admin@151.101.64.223) 1.64ms
+jupyterhub  | [I 2026-03-12 20:11:07.106 ServerApp] 200 GET /user/admin/lab/api/settings?ids_only=true&1773346267102 (admin@151.101.64.223) 2.19ms
+jupyterhub  | [I 2026-03-12 20:11:07.217 LabApp] Build is up to date
+jupyterhub  | [I 2026-03-12 20:11:07.217 ServerApp] 200 GET /user/admin/lab/api/build?1773346266962 (admin@151.101.64.223) 249.24ms
+jupyterhub  | [D 2026-03-12 20:11:07.541 JupyterHub scopes:1013] Checking access to /hub/admin via scope admin-ui
+jupyterhub  | [I 2026-03-12 20:11:07.548 JupyterHub log:192] 200 GET /hub/admin (admin@151.101.64.223) 14.60ms
+jupyterhub  | [D 2026-03-12 20:11:07.569 JupyterHub log:192] 304 GET /hub/logo (@151.101.64.223) 0.75ms
+jupyterhub  | [D 2026-03-12 20:11:07.571 JupyterHub log:192] 200 GET /hub/static/components/@fortawesome/fontawesome-free/css/fontawesome.css (@151.101.64.223) 1.14ms
+jupyterhub  | [D 2026-03-12 20:11:07.573 JupyterHub log:192] 200 GET /hub/static/components/@fortawesome/fontawesome-free/css/solid.css (@151.101.64.223) 0.38ms
+jupyterhub  | [D 2026-03-12 20:11:07.583 JupyterHub log:192] 200 GET /hub/static/components/@fortawesome/fontawesome-free/webfonts/fa-solid-900.woff2 (@151.101.64.223) 0.57ms
+jupyterhub  | [D 2026-03-12 20:11:07.593 JupyterHub scopes:1013] Checking access to /hub/api/users via scope list:users
+jupyterhub  | [I 2026-03-12 20:11:07.606 JupyterHub log:192] 200 GET /hub/api/users?include_stopped_servers=1&offset=0&limit=50&name_filter=&sort=id&state=[secret]&_xsrf=[secret] (admin@151.101.64.223) 14.36ms
+jupyterhub  | [I 2026-03-12 20:11:43.964 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346303961 (admin@151.101.64.223) 0.74ms
+jupyterhub  | [I 2026-03-12 20:11:43.964 ServerApp] 200 GET /user/admin/api/me?1773346303962 (admin@151.101.64.223) 0.31ms
+jupyterhub  | [D 2026-03-12 20:14:01.172 JupyterHub proxy:925] Proxy: Fetching GET http://127.0.0.1:8001/api/routes
+jupyterhub  | 2026-03-12T20:14:01.178Z [ConfigProxy] [32minfo[39m: 200 GET /api/routes 
+jupyterhub  | [D 2026-03-12 20:14:01.231 JupyterHub proxy:392] Checking routes
+jupyterhub  | [D 2026-03-12 20:15:48.419 JupyterHub base:411] Refreshing auth for admin
+jupyterhub  | [D 2026-03-12 20:15:48.420 JupyterHub scopes:1013] Checking access to /hub/api/users/admin/activity via scope users:activity!user=admin
+jupyterhub  | [D 2026-03-12 20:15:48.426 JupyterHub users:1005] Activity for user admin: 2026-03-12T20:11:43.964762Z
+jupyterhub  | [D 2026-03-12 20:15:48.426 JupyterHub users:1023] Activity on server admin/: 2026-03-12T20:11:43.964762Z
+jupyterhub  | [I 2026-03-12 20:15:48.430 JupyterHub log:192] 200 POST /hub/api/users/admin/activity (admin@127.0.0.1) 19.83ms
+jupyterhub  | [I 2026-03-12 20:16:09.738 JupyterHub log:192] 200 GET /hub/api/user (admin@127.0.0.1) 8.47ms
+jupyterhub  | [I 2026-03-12 20:16:09.739 ServerApp] 200 GET /user/admin/api/terminals?1773346569710 (admin@151.101.64.223) 14.09ms
+jupyterhub  | [I 2026-03-12 20:16:09.741 JupyterHub log:192] 200 GET /hub/api/user (admin@127.0.0.1) 1.73ms
+jupyterhub  | [I 2026-03-12 20:16:09.741 ServerApp] 200 GET /user/admin/api/sessions?1773346569711 (admin@151.101.64.223) 15.02ms
+jupyterhub  | [I 2026-03-12 20:16:09.742 JupyterHub log:192] 200 GET /hub/api/user (admin@127.0.0.1) 2.24ms
+jupyterhub  | [I 2026-03-12 20:16:09.742 JupyterHub log:192] 200 GET /hub/api/user (admin@127.0.0.1) 2.53ms
+jupyterhub  | [I 2026-03-12 20:16:09.742 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346569711 (admin@151.101.64.223) 14.22ms
+jupyterhub  | [I 2026-03-12 20:16:09.743 JupyterHub log:192] 200 GET /hub/api/user (admin@127.0.0.1) 0.94ms
+jupyterhub  | [I 2026-03-12 20:16:09.744 ServerApp] 200 GET /user/admin/api/kernels?1773346569707 (admin@151.101.64.223) 20.11ms
+jupyterhub  | [I 2026-03-12 20:16:09.744 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346569711 (admin@151.101.64.223) 16.27ms
+jupyterhub  | [I 2026-03-12 20:16:10.258 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346570251 (admin@151.101.64.223) 2.38ms
+jupyterhub  | [I 2026-03-12 20:16:19.750 ServerApp] 200 GET /user/admin/api/terminals?1773346579743 (admin@151.101.64.223) 1.86ms
+jupyterhub  | [I 2026-03-12 20:16:19.757 ServerApp] 200 GET /user/admin/api/sessions?1773346579750 (admin@151.101.64.223) 1.72ms
+jupyterhub  | [I 2026-03-12 20:16:19.760 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346579750 (admin@151.101.64.223) 2.56ms
+jupyterhub  | [I 2026-03-12 20:16:19.764 ServerApp] 200 GET /user/admin/api/kernels?1773346579750 (admin@151.101.64.223) 1.02ms
+jupyterhub  | [I 2026-03-12 20:16:19.766 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346579750 (admin@151.101.64.223) 7.96ms
+jupyterhub  | [I 2026-03-12 20:16:20.278 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346580270 (admin@151.101.64.223) 2.77ms
+jupyterhub  | [I 2026-03-12 20:16:23.246 JupyterHub log:192] 302 GET / -> /hub/ (@151.101.64.223) 0.81ms
+jupyterhub  | [I 2026-03-12 20:16:23.255 JupyterHub log:192] 302 GET /hub/ -> /user/admin/ (admin@151.101.64.223) 6.04ms
+jupyterhub  | [I 2026-03-12 20:16:23.258 ServerApp] 302 GET /user/admin/ -> /user/admin/lab? (@151.101.64.223) 0.54ms
+jupyterhub  | [I 2026-03-12 20:16:23.268 JupyterHub log:192] 200 GET /hub/api/user (admin@127.0.0.1) 5.33ms
+jupyterhub  | [I 2026-03-12 20:16:23.271 ServerApp] 200 GET /user/admin/lab (admin@151.101.64.223) 10.01ms
+jupyterhub  | [I 2026-03-12 20:16:23.453 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346583443 (admin@151.101.64.223) 2.67ms
+jupyterhub  | [I 2026-03-12 20:16:23.456 ServerApp] 200 GET /user/admin/api/me?1773346583443 (admin@151.101.64.223) 1.49ms
+jupyterhub  | [I 2026-03-12 20:16:23.483 ServerApp] 200 GET /user/admin/lab/api/settings?1773346583448 (admin@151.101.64.223) 28.33ms
+jupyterhub  | [I 2026-03-12 20:16:23.485 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346583456 (admin@151.101.64.223) 1.32ms
+jupyterhub  | [I 2026-03-12 20:16:23.485 ServerApp] 200 GET /user/admin/api/kernels?1773346583451 (admin@151.101.64.223) 1.20ms
+jupyterhub  | [I 2026-03-12 20:16:23.486 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346583453 (admin@151.101.64.223) 1.71ms
+jupyterhub  | [I 2026-03-12 20:16:23.487 ServerApp] 200 GET /user/admin/api/sessions?1773346583451 (admin@151.101.64.223) 0.79ms
+jupyterhub  | [I 2026-03-12 20:16:23.488 ServerApp] 200 GET /user/admin/api/terminals?1773346583451 (admin@151.101.64.223) 1.18ms
+jupyterhub  | [I 2026-03-12 20:16:23.489 ServerApp] 200 GET /user/admin/api/me?1773346583458 (admin@151.101.64.223) 0.37ms
+jupyterhub  | [I 2026-03-12 20:16:23.552 ServerApp] 200 GET /user/admin/lab/api/translations/default?1773346583542 (admin@151.101.64.223) 8.24ms
+jupyterhub  | [I 2026-03-12 20:16:23.559 ServerApp] 200 GET /user/admin/api/config/jupyterlabapputilsextensionannouncements?1773346583557 (admin@151.101.64.223) 1.11ms
+jupyterhub  | [I 2026-03-12 20:16:23.571 ServerApp] 200 GET /user/admin/lsp/status?1773346583569 (admin@151.101.64.223) 1.35ms
+jupyterhub  | [I 2026-03-12 20:16:23.586 ServerApp] 200 GET /user/admin/lab/api/translations?1773346583582 (admin@151.101.64.223) 3.52ms
+jupyterhub  | [I 2026-03-12 20:16:23.589 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/codemirror-extension:plugin?1773346583587 (admin@151.101.64.223) 1.13ms
+jupyterhub  | [I 2026-03-12 20:16:24.015 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346584013 (admin@151.101.64.223) 1.69ms
+jupyterhub  | [I 2026-03-12 20:16:24.043 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/docmanager-extension:plugin?1773346584041 (admin@151.101.64.223) 1.70ms
+jupyterhub  | [I 2026-03-12 20:16:24.045 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/notebook-extension:panel?1773346584042 (admin@151.101.64.223) 1.59ms
+jupyterhub  | [I 2026-03-12 20:16:24.207 LabApp] Build is up to date
+jupyterhub  | [I 2026-03-12 20:16:24.207 ServerApp] 200 GET /user/admin/lab/api/build?1773346583966 (admin@151.101.64.223) 235.91ms
+jupyterhub  | [I 2026-03-12 20:16:24.232 ServerApp] 200 GET /user/admin/lab/api/workspaces/default?1773346584231 (admin@151.101.64.223) 0.69ms
+jupyterhub  | [I 2026-03-12 20:16:24.286 ServerApp] 200 GET /user/admin/lab/api/settings?ids_only=true&1773346584282 (admin@151.101.64.223) 3.28ms
+jupyterhub  | [I 2026-03-12 20:16:24.417 JupyterHub log:192] 302 GET /lab -> /hub/lab (@151.101.64.223) 0.95ms
+jupyterhub  | [W 2026-03-12 20:16:24.436 JupyterHub log:192] 404 GET /hub/lab (admin@151.101.64.223) 15.59ms
+jupyterhub  | [D 2026-03-12 20:16:24.446 JupyterHub log:192] 304 GET /hub/logo (@151.101.64.223) 0.49ms
+jupyterhub  | [D 2026-03-12 20:16:24.447 JupyterHub log:192] 304 GET /hub/static/components/@fortawesome/fontawesome-free/css/solid.css (@151.101.64.223) 0.61ms
+jupyterhub  | [D 2026-03-12 20:16:24.448 JupyterHub log:192] 304 GET /hub/static/components/@fortawesome/fontawesome-free/css/fontawesome.css (@151.101.64.223) 0.56ms
+jupyterhub  | [D 2026-03-12 20:16:24.457 JupyterHub log:192] 304 GET /hub/static/components/@fortawesome/fontawesome-free/webfonts/fa-solid-900.woff2 (@151.101.64.223) 0.44ms
+jupyterhub  | [I 2026-03-12 20:16:27.632 JupyterHub log:192] 302 GET / -> /hub/ (@151.101.64.223) 1.73ms
+jupyterhub  | [I 2026-03-12 20:16:27.651 JupyterHub log:192] 302 GET /hub/ -> /user/admin/ (admin@151.101.64.223) 9.26ms
+jupyterhub  | [I 2026-03-12 20:16:27.656 ServerApp] 302 GET /user/admin/ -> /user/admin/lab? (@151.101.64.223) 0.73ms
+jupyterhub  | [I 2026-03-12 20:16:27.660 ServerApp] 200 GET /user/admin/lab (admin@151.101.64.223) 1.98ms
+jupyterhub  | [I 2026-03-12 20:16:27.831 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346587829 (admin@151.101.64.223) 1.43ms
+jupyterhub  | [I 2026-03-12 20:16:27.833 ServerApp] 200 GET /user/admin/api/me?1773346587829 (admin@151.101.64.223) 1.03ms
+jupyterhub  | [I 2026-03-12 20:16:27.868 ServerApp] 200 GET /user/admin/lab/api/settings?1773346587833 (admin@151.101.64.223) 33.99ms
+jupyterhub  | [I 2026-03-12 20:16:27.870 ServerApp] 200 GET /user/admin/api/kernels?1773346587835 (admin@151.101.64.223) 1.51ms
+jupyterhub  | [I 2026-03-12 20:16:27.871 ServerApp] 200 GET /user/admin/api/terminals?1773346587835 (admin@151.101.64.223) 1.65ms
+jupyterhub  | [I 2026-03-12 20:16:27.871 ServerApp] 200 GET /user/admin/api/sessions?1773346587835 (admin@151.101.64.223) 1.84ms
+jupyterhub  | [I 2026-03-12 20:16:27.872 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346587836 (admin@151.101.64.223) 2.45ms
+jupyterhub  | [I 2026-03-12 20:16:27.873 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346587836 (admin@151.101.64.223) 3.00ms
+jupyterhub  | [I 2026-03-12 20:16:27.874 ServerApp] 200 GET /user/admin/api/me?1773346587836 (admin@151.101.64.223) 0.53ms
+jupyterhub  | [I 2026-03-12 20:16:27.935 ServerApp] 200 GET /user/admin/lab/api/translations/default?1773346587926 (admin@151.101.64.223) 8.07ms
+jupyterhub  | [I 2026-03-12 20:16:27.943 ServerApp] 200 GET /user/admin/api/config/jupyterlabapputilsextensionannouncements?1773346587941 (admin@151.101.64.223) 1.11ms
+jupyterhub  | [I 2026-03-12 20:16:27.957 ServerApp] 200 GET /user/admin/lsp/status?1773346587955 (admin@151.101.64.223) 1.33ms
+jupyterhub  | [I 2026-03-12 20:16:27.977 ServerApp] 200 GET /user/admin/lab/api/translations?1773346587973 (admin@151.101.64.223) 3.34ms
+jupyterhub  | [I 2026-03-12 20:16:27.982 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/codemirror-extension:plugin?1773346587980 (admin@151.101.64.223) 1.08ms
+jupyterhub  | [I 2026-03-12 20:16:28.766 JupyterHub log:192] 302 GET /lab -> /hub/lab (@151.101.64.223) 1.87ms
+jupyterhub  | [W 2026-03-12 20:16:28.780 JupyterHub log:192] 404 GET /hub/lab (admin@151.101.64.223) 7.43ms
+jupyterhub  | [D 2026-03-12 20:16:28.798 JupyterHub log:192] 304 GET /hub/static/components/@fortawesome/fontawesome-free/css/fontawesome.css (@151.101.64.223) 0.47ms
+jupyterhub  | [D 2026-03-12 20:16:28.799 JupyterHub log:192] 304 GET /hub/static/components/@fortawesome/fontawesome-free/css/solid.css (@151.101.64.223) 0.75ms
+jupyterhub  | [D 2026-03-12 20:16:28.807 JupyterHub log:192] 304 GET /hub/static/components/@fortawesome/fontawesome-free/webfonts/fa-solid-900.woff2 (@151.101.64.223) 0.58ms
+jupyterhub  | [I 2026-03-12 20:16:29.764 ServerApp] 200 GET /user/admin/api/terminals?1773346589755 (admin@151.101.64.223) 1.93ms
+jupyterhub  | [I 2026-03-12 20:16:29.768 ServerApp] 200 GET /user/admin/api/sessions?1773346589760 (admin@151.101.64.223) 3.67ms
+jupyterhub  | [I 2026-03-12 20:16:29.773 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346589763 (admin@151.101.64.223) 2.77ms
+jupyterhub  | [I 2026-03-12 20:16:29.775 ServerApp] 200 GET /user/admin/api/kernels?1773346589767 (admin@151.101.64.223) 1.15ms
+jupyterhub  | [I 2026-03-12 20:16:29.779 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346589769 (admin@151.101.64.223) 3.23ms
+jupyterhub  | [I 2026-03-12 20:16:30.290 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346590283 (admin@151.101.64.223) 2.21ms
+jupyterhub  | [I 2026-03-12 20:16:31.682 JupyterHub log:192] 302 GET / -> /hub/ (@151.101.64.223) 1.76ms
+jupyterhub  | [I 2026-03-12 20:16:31.697 JupyterHub log:192] 302 GET /hub/ -> /user/admin/ (admin@151.101.64.223) 7.37ms
+jupyterhub  | [I 2026-03-12 20:16:31.704 ServerApp] 302 GET /user/admin/ -> /user/admin/lab? (@151.101.64.223) 0.79ms
+jupyterhub  | [I 2026-03-12 20:16:31.711 ServerApp] 200 GET /user/admin/lab (admin@151.101.64.223) 2.93ms
+jupyterhub  | [I 2026-03-12 20:16:31.777 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346591775 (admin@151.101.64.223) 1.12ms
+jupyterhub  | [I 2026-03-12 20:16:31.778 ServerApp] 200 GET /user/admin/api/me?1773346591775 (admin@151.101.64.223) 0.59ms
+jupyterhub  | [I 2026-03-12 20:16:31.804 ServerApp] 200 GET /user/admin/lab/api/settings?1773346591778 (admin@151.101.64.223) 24.38ms
+jupyterhub  | [I 2026-03-12 20:16:31.806 ServerApp] 200 GET /user/admin/api/kernels?1773346591779 (admin@151.101.64.223) 1.46ms
+jupyterhub  | [I 2026-03-12 20:16:31.806 ServerApp] 200 GET /user/admin/api/terminals?1773346591779 (admin@151.101.64.223) 1.71ms
+jupyterhub  | [I 2026-03-12 20:16:31.807 ServerApp] 200 GET /user/admin/api/sessions?1773346591779 (admin@151.101.64.223) 2.56ms
+jupyterhub  | [I 2026-03-12 20:16:31.809 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346591779 (admin@151.101.64.223) 3.75ms
+jupyterhub  | [W 2026-03-12 20:16:31.809 ServerApp] Skipping XSRF check for insecure request GET /user/admin/api/events/subscribe
+jupyterhub  | [I 2026-03-12 20:16:31.810 ServerApp] 101 GET /user/admin/api/events/subscribe (admin@151.101.64.223) 4.46ms
+jupyterhub  | [I 2026-03-12 20:16:31.811 ServerApp] 200 GET /user/admin/api/kernelspecs?1773346591779 (admin@151.101.64.223) 1.61ms
+jupyterhub  | [I 2026-03-12 20:16:31.811 ServerApp] 200 GET /user/admin/api/me?1773346591779 (admin@151.101.64.223) 0.47ms
+jupyterhub  | [I 2026-03-12 20:16:31.838 ServerApp] 200 GET /user/admin/lab/api/translations/default?1773346591832 (admin@151.101.64.223) 5.38ms
+jupyterhub  | [I 2026-03-12 20:16:31.842 ServerApp] 200 GET /user/admin/api/config/jupyterlabapputilsextensionannouncements?1773346591841 (admin@151.101.64.223) 0.96ms
+jupyterhub  | [I 2026-03-12 20:16:31.849 ServerApp] 200 GET /user/admin/lsp/status?1773346591847 (admin@151.101.64.223) 1.44ms
+jupyterhub  | [I 2026-03-12 20:16:31.863 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/codemirror-extension:plugin?1773346591860 (admin@151.101.64.223) 2.43ms
+jupyterhub  | [I 2026-03-12 20:16:31.863 ServerApp] 200 GET /user/admin/lab/api/translations?1773346591857 (admin@151.101.64.223) 6.02ms
+jupyterhub  | [I 2026-03-12 20:16:32.304 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346592301 (admin@151.101.64.223) 2.08ms
+jupyterhub  | [I 2026-03-12 20:16:32.321 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/docmanager-extension:plugin?1773346592318 (admin@151.101.64.223) 2.25ms
+jupyterhub  | [I 2026-03-12 20:16:32.323 ServerApp] 200 GET /user/admin/lab/api/settings/@jupyterlab/notebook-extension:panel?1773346592319 (admin@151.101.64.223) 2.00ms
+jupyterhub  | [I 2026-03-12 20:16:32.344 ServerApp] 200 GET /user/admin/lab/api/workspaces/default?1773346592343 (admin@151.101.64.223) 0.65ms
+jupyterhub  | [I 2026-03-12 20:16:32.367 ServerApp] 200 GET /user/admin/lab/api/settings?ids_only=true&1773346592364 (admin@151.101.64.223) 2.77ms
+jupyterhub  | [I 2026-03-12 20:16:32.523 LabApp] Build is up to date
+jupyterhub  | [I 2026-03-12 20:16:32.523 ServerApp] 200 GET /user/admin/lab/api/build?1773346592259 (admin@151.101.64.223) 258.37ms
+jupyterhub  | [I 2026-03-12 20:16:33.373 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346593365 (admin@151.101.64.223) 2.47ms
+jupyterhub  | [I 2026-03-12 20:16:33.386 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346593377 (admin@151.101.64.223) 4.99ms
+jupyterhub  | [I 2026-03-12 20:16:33.927 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346593918 (admin@151.101.64.223) 2.37ms
+jupyterhub  | [I 2026-03-12 20:16:39.777 ServerApp] 200 GET /user/admin/api/terminals?1773346599769 (admin@151.101.64.223) 2.02ms
+jupyterhub  | [I 2026-03-12 20:16:39.781 ServerApp] 200 GET /user/admin/api/sessions?1773346599773 (admin@151.101.64.223) 1.84ms
+jupyterhub  | [I 2026-03-12 20:16:39.788 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346599779 (admin@151.101.64.223) 2.74ms
+jupyterhub  | [I 2026-03-12 20:16:39.790 ServerApp] 200 GET /user/admin/api/kernels?1773346599779 (admin@151.101.64.223) 0.98ms
+jupyterhub  | [I 2026-03-12 20:16:39.793 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346599782 (admin@151.101.64.223) 3.08ms
+jupyterhub  | [I 2026-03-12 20:16:40.306 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346600298 (admin@151.101.64.223) 2.25ms
+jupyterhub  | [I 2026-03-12 20:16:41.841 ServerApp] 200 GET /user/admin/api/terminals?1773346601834 (admin@151.101.64.223) 1.65ms
+jupyterhub  | [I 2026-03-12 20:16:41.845 ServerApp] 200 GET /user/admin/api/kernels?1773346601834 (admin@151.101.64.223) 3.27ms
+jupyterhub  | [I 2026-03-12 20:16:41.849 ServerApp] 200 GET /user/admin/api/sessions?1773346601835 (admin@151.101.64.223) 2.83ms
+jupyterhub  | [I 2026-03-12 20:16:41.853 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346601835 (admin@151.101.64.223) 2.29ms
+jupyterhub  | [I 2026-03-12 20:16:43.401 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346603391 (admin@151.101.64.223) 5.06ms
+jupyterhub  | [I 2026-03-12 20:16:43.915 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346603908 (admin@151.101.64.223) 2.76ms
+jupyterhub  | [I 2026-03-12 20:16:49.971 ServerApp] 200 GET /user/admin/api/terminals?1773346609961 (admin@151.101.64.223) 2.03ms
+jupyterhub  | [I 2026-03-12 20:16:49.974 ServerApp] 200 GET /user/admin/api/sessions?1773346609961 (admin@151.101.64.223) 2.03ms
+jupyterhub  | [I 2026-03-12 20:16:49.976 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346609962 (admin@151.101.64.223) 2.75ms
+jupyterhub  | [I 2026-03-12 20:16:49.979 ServerApp] 200 GET /user/admin/api/kernels?1773346609962 (admin@151.101.64.223) 2.82ms
+jupyterhub  | [I 2026-03-12 20:16:49.983 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346609962 (admin@151.101.64.223) 6.55ms
+jupyterhub  | [I 2026-03-12 20:16:50.968 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346610961 (admin@151.101.64.223) 2.63ms
+jupyterhub  | [I 2026-03-12 20:16:51.857 ServerApp] 200 GET /user/admin/api/terminals?1773346611848 (admin@151.101.64.223) 1.79ms
+jupyterhub  | [I 2026-03-12 20:16:51.862 ServerApp] 200 GET /user/admin/api/kernels?1773346611851 (admin@151.101.64.223) 2.68ms
+jupyterhub  | [I 2026-03-12 20:16:51.864 ServerApp] 200 GET /user/admin/api/sessions?1773346611854 (admin@151.101.64.223) 1.45ms
+jupyterhub  | [I 2026-03-12 20:16:51.867 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346611859 (admin@151.101.64.223) 2.80ms
+jupyterhub  | [I 2026-03-12 20:16:53.417 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346613408 (admin@151.101.64.223) 5.08ms
+jupyterhub  | [I 2026-03-12 20:16:53.931 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346613923 (admin@151.101.64.223) 2.75ms
+jupyterhub  | [I 2026-03-12 20:17:01.874 ServerApp] 200 GET /user/admin/api/terminals?1773346621864 (admin@151.101.64.223) 2.39ms
+jupyterhub  | [I 2026-03-12 20:17:01.877 ServerApp] 200 GET /user/admin/api/sessions?1773346621869 (admin@151.101.64.223) 2.55ms
+jupyterhub  | [I 2026-03-12 20:17:01.879 ServerApp] 200 GET /user/admin/api/kernels?1773346621868 (admin@151.101.64.223) 1.36ms
+jupyterhub  | [I 2026-03-12 20:17:01.884 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346621872 (admin@151.101.64.223) 2.95ms
+jupyterhub  | [I 2026-03-12 20:17:03.434 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346623423 (admin@151.101.64.223) 5.97ms
+jupyterhub  | [I 2026-03-12 20:17:03.947 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346623941 (admin@151.101.64.223) 2.42ms
+jupyterhub  | [I 2026-03-12 20:17:11.887 ServerApp] 200 GET /user/admin/api/terminals?1773346631879 (admin@151.101.64.223) 1.63ms
+jupyterhub  | [I 2026-03-12 20:17:11.889 ServerApp] 200 GET /user/admin/api/sessions?1773346631882 (admin@151.101.64.223) 1.39ms
+jupyterhub  | [I 2026-03-12 20:17:11.891 ServerApp] 200 GET /user/admin/api/kernels?1773346631882 (admin@151.101.64.223) 1.05ms
+jupyterhub  | [I 2026-03-12 20:17:11.894 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346631889 (admin@151.101.64.223) 2.16ms
+jupyterhub  | [I 2026-03-12 20:17:13.453 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346633441 (admin@151.101.64.223) 6.44ms
+jupyterhub  | [I 2026-03-12 20:17:13.965 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346633958 (admin@151.101.64.223) 2.06ms
+jupyterhub  | [I 2026-03-12 20:17:21.901 ServerApp] 200 GET /user/admin/api/terminals?1773346641891 (admin@151.101.64.223) 2.51ms
+jupyterhub  | [I 2026-03-12 20:17:21.905 ServerApp] 200 GET /user/admin/api/sessions?1773346641893 (admin@151.101.64.223) 2.65ms
+jupyterhub  | [I 2026-03-12 20:17:21.908 ServerApp] 200 GET /user/admin/api/kernels?1773346641894 (admin@151.101.64.223) 2.10ms
+jupyterhub  | [I 2026-03-12 20:17:21.911 ServerApp] 200 GET /user/admin/lab/api/workspaces?1773346641899 (admin@151.101.64.223) 1.43ms
+jupyterhub  | [I 2026-03-12 20:17:23.467 ServerApp] 200 GET /user/admin/api/contents?content=1&hash=0&1773346643458 (admin@151.101.64.223) 5.14ms
+jupyterhub  | [I 2026-03-12 20:17:23.980 ServerApp] 204 PUT /user/admin/lab/api/workspaces/default?1773346643972 (admin@151.101.64.223) 2.54ms
